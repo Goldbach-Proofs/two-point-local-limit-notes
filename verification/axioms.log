@@ -1,0 +1,20 @@
+'AllScalesEPSElliott.Community.proved_mod_five_theta_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllScalesEPSElliott.Community.proved_coleman_vk_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllScalesEPSElliott.Community.proved_mrt_short_exp_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllScalesEPSElliott.Community.proved_oai007_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElliottItem1.adjacent_divisor_ratio_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElliottItem1.adjacent_divisor_ratio_central_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RecheckItem1.expanded_adjacent_divisor_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RecheckItem1.expanded_adjacent_divisor_ratio_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElliottItem4.moving_shift_joint_erdos_kac_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElliottItem4.moving_shift_joint_erdos_kac_relative_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TwoPoint.RecheckItem4.expanded_moving_shift_joint_erdos_kac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RecheckItem4.expanded_moving_shift_joint_erdos_kac_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElliottItem1.ratio_density_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElliottItem1.adjacent_divisor_ratio_with_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

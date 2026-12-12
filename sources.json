@@ -1,0 +1,3418 @@
+{
+  "repositories": {
+    "visio": [
+      "Visio-Vanitas/all-scales-eps-elliott",
+      "c0eb4c84dda75f7c2baaa7927cfa5b72f695a960"
+    ],
+    "community": [
+      "CGandGameEngineLearner/goldbach-proofs",
+      "b5ac4ca7570019b4a32b88d66e59652c49642b82"
+    ],
+    "notes": [
+      "lXiaoSel1/two-point-local-limit-notes",
+      "9c4f1e249c4166af9ad739db46807ac317e93a2b"
+    ]
+  },
+  "modules": {
+    "AllScalesEPSElliott.Applications.FixedBadPrimeSplit": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/FixedBadPrimeSplit.lean",
+      "sha256": "d3c0d04b0b4471b22921e7295e3b83e8c50ef7a0648acf6648a4fde6873f3dd4",
+      "imports": [
+        "AllScalesEPSElliott.Applications.ShiftedSmoothPairTransfer"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.Joint2DDyadicHelpers": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/Joint2DDyadicHelpers.lean",
+      "sha256": "1e5f70714b21ed7346e5ffe7c6166f6fe3535fcd7c9e711cc2ad2929d6576a90",
+      "imports": [
+        "AllScalesEPSElliott.Applications.Joint2DUnsmoothing",
+        "AllScalesEPSElliott.Applications.ShiftedOmegaHelpers",
+        "AllScalesEPSElliott.Stage2Elliott.IntervalPhaseDecay",
+        "AllScalesEPSElliott.Assembly.FourierAssembly",
+        "AllScalesEPSElliott.LowFrequency.DyadicSmoothing"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.Joint2DFourierCore": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/Joint2DFourierCore.lean",
+      "sha256": "3dce1e47aed279a04cdf4b3b5fccf0fa45b4ee9475f34df8d1b88d38dd82c4b8",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.PrimeModelLocalLimit",
+        "AllScalesEPSElliott.LowFrequency.JumpEstimates"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.Joint2DModelBounds": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/Joint2DModelBounds.lean",
+      "sha256": "bab52e5fdbcccd2d2de9efdf9d4cf4c546a745d253640b3e2ffabcdf19f1b3f7",
+      "imports": [
+        "AllScalesEPSElliott.Applications.Joint2DModelLLT"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.Joint2DModelLLT": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/Joint2DModelLLT.lean",
+      "sha256": "f5a4726397e9d3dac12a2aa1816bffd9b43d8edd08559b3755de3bc86edaf417",
+      "imports": [
+        "AllScalesEPSElliott.Applications.Joint2DFourierCore"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.Joint2DSmoothing": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/Joint2DSmoothing.lean",
+      "sha256": "6330e2ffb44a168590e383e33e3531d2075eb080181350c81e355bf2b26e251d",
+      "imports": [
+        "AllScalesEPSElliott.Applications.Joint2DModelBounds",
+        "AllScalesEPSElliott.LowFrequency.DyadicSmoothing",
+        "AllScalesEPSElliott.LowFrequency.SmoothedModel"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.Joint2DUnsmoothing": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/Joint2DUnsmoothing.lean",
+      "sha256": "ec6f094476788b2989dcc60e1f7af436edb1fa99fb8ea8670149b870c857af7f",
+      "imports": [
+        "AllScalesEPSElliott.Applications.Joint2DSmoothing"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.PiltzConstant": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/PiltzConstant.lean",
+      "sha256": "f377055af47c14df3cbc8489d39a2f838e7c0a24b24c339d6a8a4963a10eb387",
+      "imports": [
+        "AllScalesEPSElliott.Applications.PiltzDivisorCore",
+        "AllScalesEPSElliott.LowFrequency.TauOddPartBounds",
+        "AllScalesEPSElliott.LowFrequency.TauSmoothClassLaw"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.PiltzDivisorCore": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/PiltzDivisorCore.lean",
+      "sha256": "1f95a57ab60e2e94cb0edd9415fbc77010b7ecfd12cdec133ad8575f4f77300d",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauSmoothClasses",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelTail"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.ShiftedOmegaHelpers": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/ShiftedOmegaHelpers.lean",
+      "sha256": "70b03b9aaf79b44919321378233f790c36082e62787c7e28f7495256a6c2015e",
+      "imports": [
+        "AllScalesEPSElliott.Assembly.DyadicToPrefix",
+        "AllScalesEPSElliott.LowFrequency.PrimeModelLocalLimit",
+        "AllScalesEPSElliott.LowFrequency.SmoothedModel",
+        "AllScalesEPSElliott.Applications.ShiftedSmoothPairTransfer"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzConstant": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzConstant.lean",
+      "sha256": "c61ac1d68b401edcf79138a2d4fdfb9aadcc751ab4edde2f792789b6edab8025",
+      "imports": [
+        "AllScalesEPSElliott.Applications.PiltzConstant",
+        "AllScalesEPSElliott.Applications.FixedBadPrimeSplit"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzPositivityHelpers": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzPositivityHelpers.lean",
+      "sha256": "5d7e300b7bc674f5ae0493999d7c775e58d8386d4875e17b6fd2383a9b05afa5",
+      "imports": [
+        "AllScalesEPSElliott.Applications.ShiftedPiltzConstant"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.ShiftedSmoothPairCRT": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/ShiftedSmoothPairCRT.lean",
+      "sha256": "f3573dfbbeb842dcd3f83ba22d9ea8af3957c6afb56f3fe6fd13e56d344842be",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieveModel"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.ShiftedSmoothPairSieve": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/ShiftedSmoothPairSieve.lean",
+      "sha256": "45090796324054f6b0b8333f3b144e0c0906ade5f55fd8d4f95b13fbcc1b88f6",
+      "imports": [
+        "AllScalesEPSElliott.Applications.ShiftedSmoothPairCRT"
+      ]
+    },
+    "AllScalesEPSElliott.Applications.ShiftedSmoothPairTransfer": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Applications/ShiftedSmoothPairTransfer.lean",
+      "sha256": "868d7641fae4b472213fbda09d38ea2a5fe503a21f47067d42c9e7af3343acd4",
+      "imports": [
+        "AllScalesEPSElliott.Applications.ShiftedSmoothPairSieve",
+        "AllScalesEPSElliott.LowFrequency.SmoothDeletion"
+      ]
+    },
+    "AllScalesEPSElliott.Assembly.DyadicToPrefix": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Assembly/DyadicToPrefix.lean",
+      "sha256": "ff88fd41a6cc50e7ab28f37279e44255db77b17ab4dbd2c1af4e30c761dff7e2",
+      "imports": [
+        "AllScalesEPSElliott.Defs"
+      ]
+    },
+    "AllScalesEPSElliott.Assembly.EmpiricalDyadicLLT": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Assembly/EmpiricalDyadicLLT.lean",
+      "sha256": "586c77ad59bc91f912c2ca6ea3c099e47067998f911652bad28bea8d8fefac57",
+      "imports": [
+        "AllScalesEPSElliott.Assembly.FourierAssembly",
+        "AllScalesEPSElliott.LowFrequency.DyadicSmoothing"
+      ]
+    },
+    "AllScalesEPSElliott.Assembly.FourierAssembly": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Assembly/FourierAssembly.lean",
+      "sha256": "5f820f0e86484c89784ee651101ada6a806ba8006901721265ac5bada7e9986c",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothedModel"
+      ]
+    },
+    "AllScalesEPSElliott.Assembly.GaussianPrefix": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Assembly/GaussianPrefix.lean",
+      "sha256": "b208757fd72acb00f6511a5674d1d903d7868a256e27045e588db6843a5b5923",
+      "imports": [
+        "AllScalesEPSElliott.Assembly.PrefixCounts",
+        "AllScalesEPSElliott.LowFrequency.SmoothedModel"
+      ]
+    },
+    "AllScalesEPSElliott.Assembly.PrefixCounts": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Assembly/PrefixCounts.lean",
+      "sha256": "70f3cb29161ef89e4077498254a41172adf7fdedc5a815b1f05112468fcfdcfe",
+      "imports": [
+        "AllScalesEPSElliott.Assembly.DyadicToPrefix"
+      ]
+    },
+    "AllScalesEPSElliott.Assembly.PrefixLocalLimit": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Assembly/PrefixLocalLimit.lean",
+      "sha256": "b993c14bd286b2263fb185a3fc85acb4f871635656a5eb0db5400ff77218eaf9",
+      "imports": [
+        "AllScalesEPSElliott.Assembly.EmpiricalDyadicLLT",
+        "AllScalesEPSElliott.Assembly.GaussianPrefix"
+      ]
+    },
+    "AllScalesEPSElliott.Community.AllDischargedInputs": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/AllDischargedInputs.lean",
+      "sha256": "d35f2da8e5c1d2e99e7367b0021d8e5643f1c9785b2ea5b4e28f186ba832c5d1",
+      "imports": [
+        "AllScalesEPSElliott.Community.DischargedInputs",
+        "AllScalesEPSElliott.Community.AntBridge.ModFiveThetaBridge",
+        "AllScalesEPSElliott.Community.AntBridge.ColemanVKBridge",
+        "AllScalesEPSElliott.Community.Oai007FullBridge",
+        "AllScalesEPSElliott.Community.MrtFullBridge"
+      ]
+    },
+    "AllScalesEPSElliott.Community.AntBridge.ColemanVKBridge": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/AntBridge/ColemanVKBridge.lean",
+      "sha256": "f67d7d15d26f3cbb2c376fefc40f8810939b6fe7e56c10861668efbeb6851764",
+      "imports": [
+        "AllScalesEPSElliott.Community.AntBridge.ColemanVK_TwistedPsi",
+        "AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz",
+        "AllScalesEPSElliott.Community.HarvestGlue"
+      ]
+    },
+    "AllScalesEPSElliott.Community.AntBridge.ColemanVK_TwistedPsi": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/AntBridge/ColemanVK_TwistedPsi.lean",
+      "sha256": "bed61441d515383102dfbf2d6ff4e7ead1f95139fb77ab98eb5424e6c9d4cef0",
+      "imports": [
+        "AllScalesEPSElliott.Community.AntBridge.ColemanVK_ZeroFree",
+        "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron",
+        "AnalyticNumberTheory.DirichletSeries.PerronRectangle",
+        "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions",
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.Community.AntBridge.ColemanVK_ZeroFree": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/AntBridge/ColemanVK_ZeroFree.lean",
+      "sha256": "e62fdb8cd7faf77782204c928e7769f1b860e33755a585f4d1f11db73f1a2e3b",
+      "imports": [
+        "AnalyticNumberTheory.DirichletLFunctions.VinogradovStrips",
+        "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion"
+      ]
+    },
+    "AllScalesEPSElliott.Community.AntBridge.ModFiveThetaBridge": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/AntBridge/ModFiveThetaBridge.lean",
+      "sha256": "27e918cb0f441f5122239fbd97db71985464396d2bd1356c36e80101092687d7",
+      "imports": [
+        "AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz",
+        "AllScalesEPSElliott.Community.HarvestGlue"
+      ]
+    },
+    "AllScalesEPSElliott.Community.ClassicalPNTPrimeSumProof": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/ClassicalPNTPrimeSumProof.lean",
+      "sha256": "dabebc7b74471b8f629dce75739d4352ccd22167543d2e68812694e71ca8ca32",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.ChebyshevElementary"
+      ]
+    },
+    "AllScalesEPSElliott.Community.DischargedInputs": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/DischargedInputs.lean",
+      "sha256": "fc36494c5c151062135e431f611fdb7a7999de74bf6ad53a9cb2351f79a98fc7",
+      "imports": [
+        "AllScalesEPSElliott.Community.MertensBridge",
+        "AllScalesEPSElliott.Community.ClassicalPNTPrimeSumProof",
+        "AllScalesEPSElliott.Community.FundamentalSieveBridge",
+        "AllScalesEPSElliott.Community.SmoothNumberTailProof",
+        "AllScalesEPSElliott.Community.Oai007CutAndSiteBridge"
+      ]
+    },
+    "AllScalesEPSElliott.Community.FundamentalSieveBridge": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/FundamentalSieveBridge.lean",
+      "sha256": "683ce1099c7283bddd0f9b36b5a0e644898c4b921ce5836e137bd38b15a0d3a5",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs",
+        "AllScalesEPSElliott.Community.GoldbachProofs.KcOmegaFundamentalSieve"
+      ]
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.CanfieldErdosPomerance1983SmoothNumbersUniform": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/CanfieldErdosPomerance1983SmoothNumbersUniform.lean",
+      "sha256": "e243793f807f0dda82bace5f0875f854279067ff686ea2199543c27f862b8ef3",
+      "imports": []
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope.lean",
+      "sha256": "7807c563d1dab4b3430805682aab981707523fd38e7911fc931c3cd4636203bd",
+      "imports": [
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.Defs",
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.DegBounds",
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.RareWalks",
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.PrimeCosine",
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.DensBound"
+      ]
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.Defs": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/Defs.lean",
+      "sha256": "1ca5d6571bc62fd5fe4120762877047f2afeb68163c23de0df13d8cd9c4c827f",
+      "imports": []
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.DegBounds": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/DegBounds.lean",
+      "sha256": "0ef3db9da99c2d411b39f08fbafb683687effe4a8ce8b5e0cd3c3c4ae2775485",
+      "imports": [
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.Defs"
+      ]
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.DensBound": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/DensBound.lean",
+      "sha256": "9a7ffc8d6dd85c30c90d608e9628293d3811482ad6375dcf9dd1eb675cb3f801",
+      "imports": [
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.Defs",
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.PrimeCosine"
+      ]
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.PrimeCosine": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/PrimeCosine.lean",
+      "sha256": "68703aae9fe5015c8329a9a7046fd4e6fcdbc5209d39932ecc6ffcbb3386b80c",
+      "imports": [
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.Defs"
+      ]
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.RareWalks": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/RareWalks.lean",
+      "sha256": "6704f9b0b370b9d6bac6e02403033c3ac871386f9fc74efeb4e54b046aa204c1",
+      "imports": [
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.Defs"
+      ]
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.KcOmegaFundamentalSieve": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/KcOmegaFundamentalSieve.lean",
+      "sha256": "f853439cac3500afd9922a49640f31933364d7cdec5847e0656a6d0d186ccf6b",
+      "imports": []
+    },
+    "AllScalesEPSElliott.Community.HarvestGlue": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/HarvestGlue.lean",
+      "sha256": "51c5364f07e7ea0bce578fbf8341b8a3d62b506276fd36974815180f3cddee96",
+      "imports": [
+        "AllScalesEPSElliott.Community.HarvestStatements"
+      ]
+    },
+    "AllScalesEPSElliott.Community.HarvestStatements": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/HarvestStatements.lean",
+      "sha256": "be90bc424b8188c8401f4fa9cc11886c0335f4b15fba4b6952eb8aee41c985f4",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs",
+        "AllScalesEPSElliott.Stage2Elliott.ArithmeticGraph"
+      ]
+    },
+    "AllScalesEPSElliott.Community.MertensBridge": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/MertensBridge.lean",
+      "sha256": "97583050c85e34d1e36296429e5ebb29cbd3392b21b830bbbe9d62c5ea974eb7",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs",
+        "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+      ]
+    },
+    "AllScalesEPSElliott.Community.MrtFullBridge": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/MrtFullBridge.lean",
+      "sha256": "e0280b3df34c5041357e907d79f81acbcd012d2a6b24b9a3140ecc94ba92ffb9",
+      "imports": [
+        "AllScalesEPSElliott.Community.HarvestGlue",
+        "Conjectures.Erdos.EpsMrtShortExponential"
+      ]
+    },
+    "AllScalesEPSElliott.Community.Oai007CutAndSiteBridge": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/Oai007CutAndSiteBridge.lean",
+      "sha256": "2bd699c7acf56562ff177f60a6d6c37d64d003677dd316f7798012b9bb4aed6a",
+      "imports": [
+        "AllScalesEPSElliott.Community.HarvestGlue",
+        "Conjectures.Erdos.EpsOai007TruncatedSiteWeight",
+        "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope"
+      ]
+    },
+    "AllScalesEPSElliott.Community.Oai007FullBridge": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/Oai007FullBridge.lean",
+      "sha256": "e4684a2692f3d3660ca9c0354210ad5d4e95d34522a84b365c4700be81fe094d",
+      "imports": [
+        "AllScalesEPSElliott.Community.Oai007CutAndSiteBridge",
+        "Conjectures.Erdos.EpsOai007WordwiseTrace"
+      ]
+    },
+    "AllScalesEPSElliott.Community.SmoothNumberTailHelpers": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/SmoothNumberTailHelpers.lean",
+      "sha256": "096fcd6055f7711d321b46a8c81233ae364ac5b9ee24df288d40c6ea797b25b1",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauOddPartConstant"
+      ]
+    },
+    "AllScalesEPSElliott.Community.SmoothNumberTailProof": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/SmoothNumberTailProof.lean",
+      "sha256": "50c3cda73da3ff5b3017e85e543d37ceb9fcece7611a7309c65b0c5a366cba23",
+      "imports": [
+        "AllScalesEPSElliott.Community.SmoothNumberTailSieve",
+        "AllScalesEPSElliott.Community.GoldbachProofs.CanfieldErdosPomerance1983SmoothNumbersUniform"
+      ]
+    },
+    "AllScalesEPSElliott.Community.SmoothNumberTailSieve": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Community/SmoothNumberTailSieve.lean",
+      "sha256": "afbe42eb49b0467e2dd0449a095e2ac61a907e06e946e20794164595c1e419f6",
+      "imports": [
+        "AllScalesEPSElliott.Community.SmoothNumberTailHelpers",
+        "AllScalesEPSElliott.Community.MertensBridge",
+        "AllScalesEPSElliott.Community.FundamentalSieveBridge"
+      ]
+    },
+    "AllScalesEPSElliott.Defs": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Defs.lean",
+      "sha256": "e45223810729d9640fe63a1d65e4ddb3d2c07f0e2ef8c360cf02d88613f4b7fb",
+      "imports": []
+    },
+    "AllScalesEPSElliott.DirectedSpectral.HermitianSplit": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/DirectedSpectral/HermitianSplit.lean",
+      "sha256": "e61eb9540784106032cbabe38646ddfa614e65d02b4c6a580f8571cb7ffa0140",
+      "imports": []
+    },
+    "AllScalesEPSElliott.DirectedSpectral.NoncommutingTransfer": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/DirectedSpectral/NoncommutingTransfer.lean",
+      "sha256": "bf22dbc088ab3388c808e60ce0a53ec2e7e0fbb7b058b5eb4c4b0705c256d1c4",
+      "imports": []
+    },
+    "AllScalesEPSElliott.DirectedSpectral.PaddingBackwardInduction": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/DirectedSpectral/PaddingBackwardInduction.lean",
+      "sha256": "068bdf733e27189e989543fb4838ffdfdec3d1c7dc5382a2238fa39cac753451",
+      "imports": []
+    },
+    "AllScalesEPSElliott.DirectedSpectral.TraceComparison": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/DirectedSpectral/TraceComparison.lean",
+      "sha256": "5e36dd4a7211e051e52a787199b63c9013535954f9385d17396d3612bf771944",
+      "imports": [
+        "AllScalesEPSElliott.DirectedSpectral.HermitianSplit"
+      ]
+    },
+    "AllScalesEPSElliott.DirectedSpectral.WeightedSchurAndBlocks": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/DirectedSpectral/WeightedSchurAndBlocks.lean",
+      "sha256": "2fd871775527628f7e71541df89f697c03ffe9e4ae473dad64e94b419d144863",
+      "imports": []
+    },
+    "AllScalesEPSElliott.HighFrequency.CorrelationScales": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/CorrelationScales.lean",
+      "sha256": "cc1416804f90ee8d6845e4bdeca8abc2c981edbf0dbf495c02a695bc248f681e",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.DyadicDistance": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/DyadicDistance.lean",
+      "sha256": "feba2e7b187218be0fb42dff6ab61e75f79e58de2209d34118c8b4473abac8b2",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.ThreeRegimePhaseDistance",
+        "AllScalesEPSElliott.Assembly.DyadicToPrefix"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.PhaseDistanceBands": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/PhaseDistanceBands.lean",
+      "sha256": "98027f56c3c1d9a878687bc36ce15bdccbe765d4b49b692564e3dc578dca120a",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.PhaseScaleBounds": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/PhaseScaleBounds.lean",
+      "sha256": "2de75fd5cc80fdc414bbb3c7c7f57cc6a8cc3991048658de01c3ac30cf66844e",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.PrimeMassScales"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.PrimeMassScales": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/PrimeMassScales.lean",
+      "sha256": "8ce1d16f5492066a8c6b07db44ecc4b609e7031933a047f9df2e192349778262",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughBoxCounts": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/RoughBoxCounts.lean",
+      "sha256": "00baaa21ed3d9c966655d2d74dfb1f1da2ae8af5634904770436e1214ed12a1b",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.RoughBoxSieve",
+        "AllScalesEPSElliott.HighFrequency.RoughCenteringGrowingL"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughBoxSieve": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/RoughBoxSieve.lean",
+      "sha256": "c316e027352a12f4b7f5c73b4ac8f1f0b195516e3170176603b80ef274f90118",
+      "imports": []
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughCenteringGrowingL": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/RoughCenteringGrowingL.lean",
+      "sha256": "d536a3b454baf1342fd4040c00c6c75a0055717c95550349b2e8909d9e177d5e",
+      "imports": []
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughEnergyScales": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/RoughEnergyScales.lean",
+      "sha256": "9590a1305e270819d2a585c0b008bd4081eb2ba210893a8a6abf19ffb894d217",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.RoughBoxCounts",
+        "AllScalesEPSElliott.HighFrequency.PrimeMassScales"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughMRT": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/RoughMRT.lean",
+      "sha256": "82132d197dbd4785d8564de9e7012cfd78ae20a310e49cd94d4247786a690c2c",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.RoughShiftCorrelation",
+        "AllScalesEPSElliott.HighFrequency.UniformShortSums"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughMean": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/RoughMean.lean",
+      "sha256": "9b3593d8372f8646ad2f10fcfe739e9d541a14057117c8347b25ab065992c243",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.RoughCenteringGrowingL",
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughShiftCorrelation": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/RoughShiftCorrelation.lean",
+      "sha256": "907111769bce8cc9e2acac2d723c0e916965d147b73e3dbf27017e7248f3cf29",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.RoughMean",
+        "AllScalesEPSElliott.HighFrequency.RoughEnergyScales"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.ThreeRegimePhaseDistance": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/ThreeRegimePhaseDistance.lean",
+      "sha256": "70bcc21aa3cccc04493d6a90d44164bef07502d5dca8101548cec9bf3579327d",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.PhaseDistanceBands",
+        "AllScalesEPSElliott.HighFrequency.PhaseScaleBounds"
+      ]
+    },
+    "AllScalesEPSElliott.HighFrequency.UniformShortSums": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/HighFrequency/UniformShortSums.lean",
+      "sha256": "58af12453dbc3b800d741185410201ee2b91c48b1038da878cc9dc24cb5d0893",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.DyadicDistance"
+      ]
+    },
+    "AllScalesEPSElliott.LiteratureInputs": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LiteratureInputs.lean",
+      "sha256": "c48c0dbb65d9ceb7e3d89adecba67bb5538e8270c1c31b6af382ba1a25a8cad7",
+      "imports": [
+        "AllScalesEPSElliott.Defs",
+        "AllScalesEPSElliott.Stage2Elliott.ArithmeticGraph"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.ArithmeticBandTransfer": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/ArithmeticBandTransfer.lean",
+      "sha256": "fef4506e21224140fdde1651703f784e970f9b11a205a14e818479c358e1085f",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.JumpModeMap",
+        "AllScalesEPSElliott.LowFrequency.SmoothPairTestTransfer"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.DyadicSmoothing": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/DyadicSmoothing.lean",
+      "sha256": "8dc93dd25ca18c7fa1a4a690b1fc245e23baebdbe05714a86040124b1caa843d",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.ArithmeticBandTransfer",
+        "AllScalesEPSElliott.LowFrequency.SmoothedModel",
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieveScales"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.ExactSmoothCRT": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/ExactSmoothCRT.lean",
+      "sha256": "8e6cd4e5f5db01f0274e8e9848a534583e4cd6340cb33a738b6ccba41499e264",
+      "imports": [
+        "AllScalesEPSElliott.Defs"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.FourierCutoffAndPoisson": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/FourierCutoffAndPoisson.lean",
+      "sha256": "6d42cb53a1c3958f60e6434c25f2e130e32cd6760852946d2a491ca9ae6bdfbd",
+      "imports": [
+        "AllScalesEPSElliott.Defs"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.JumpEstimates": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/JumpEstimates.lean",
+      "sha256": "13c98859f2c31214b65857758a0f219e4926cb6ba1982e573d85a0b350fbc4f6",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.PrimeJumps"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.JumpModeMap": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/JumpModeMap.lean",
+      "sha256": "fc30cefc5eb00621a93fde67a89a9b51907394712e21ba0f8e883ff2aaf2589e",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.PrimeModelLocalLimit"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.LocalLimitTheorem": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/LocalLimitTheorem.lean",
+      "sha256": "87d1a9e3e0ea67fe887e0f0e4017be7120fb95e52c4416d66948325f84d07a04",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.PrimeJumps",
+        "AllScalesEPSElliott.LowFrequency.FourierCutoffAndPoisson"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.PrimeJumps": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/PrimeJumps.lean",
+      "sha256": "b05edb6be38d041264214dd2ceec87e59eac59e415ae48f1bf24ac3593ed77db",
+      "imports": []
+    },
+    "AllScalesEPSElliott.LowFrequency.PrimeModelLocalLimit": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/PrimeModelLocalLimit.lean",
+      "sha256": "9bb5c37df42dd5dbcf9cc9fbe972d2dc73376728542bce68a672374ec34b52d9",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.LocalLimitTheorem",
+        "AllScalesEPSElliott.LowFrequency.JumpEstimates"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.PrimeModelScales": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/PrimeModelScales.lean",
+      "sha256": "cb93ccf34a7f5ebbfe02a6dca9b7d390ab6dadb80b60d5b2baae9fc13310ef95",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.PrimeModelLocalLimit",
+        "AllScalesEPSElliott.HighFrequency.PrimeMassScales"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothDeletion": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothDeletion.lean",
+      "sha256": "74c4696c5ef349de5f5a3008feaf10e76fdbf2787cc4fb994df6b755bb989b4a",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs",
+        "AllScalesEPSElliott.LowFrequency.TauOddPartConstant"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairAggregation": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairAggregation.lean",
+      "sha256": "0f1e47e8708dbd3d613bc5508ef39fb6c75a053b854a60734fa6e8ad3e69bb08",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieveModel"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieve": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieve.lean",
+      "sha256": "f5fce49cb5c01d601868d148342f5462163057e93808ceeec4b7c3d301606484",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieveFactors"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveCRT": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveCRT.lean",
+      "sha256": "f908b157da20054b709deeeeb9dc93305e43a9dc550415ea6cec74f96ee9affe",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveFactors": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveFactors.lean",
+      "sha256": "20948a25c09c2b87088473bfad08c75c9b7f2fe4f0ee856078f5ed9cde73b815",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieveCRT",
+        "AllScalesEPSElliott.LowFrequency.ExactSmoothCRT"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveModel": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveModel.lean",
+      "sha256": "9425eb5a83768af1d3c2afe3e8c9027d3aff76e137a8a165fb1be9a8317e1634",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieve",
+        "AllScalesEPSElliott.LowFrequency.PrimeJumps"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveScales": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveScales.lean",
+      "sha256": "9951f5db5db7ad0d762e40c9eda67a82d0ee416098963a7eb97207a52b6df5fc",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothPairAggregation",
+        "AllScalesEPSElliott.LowFrequency.PrimeModelScales"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveSquarefreeTail": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveSquarefreeTail.lean",
+      "sha256": "c430ab5596e15e6a9bf56df993a02bb6588e5e19d496530184e5a79af427deaf",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieve",
+        "AllScalesEPSElliott.LowFrequency.TauOddPartConstant"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairTestTransfer": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairTestTransfer.lean",
+      "sha256": "97466878492584bb239d984983dc286815dd80f361b44b32819cefd3f072dc5c",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothPairAggregation",
+        "AllScalesEPSElliott.LowFrequency.SmoothDeletion"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothedModel": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothedModel.lean",
+      "sha256": "6f39eb517929c5c382bd5f9487f113b78f6e33faf0b42eb6bb2f1a140e59539e",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.PrimeModelScales",
+        "AllScalesEPSElliott.LowFrequency.SmoothingKernel"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothingKernel": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/SmoothingKernel.lean",
+      "sha256": "74f3342f8c1043a5eb443571c57466c7bd5372141385e80f76bd3d0de91cfdd1",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.FourierCutoffAndPoisson"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticCRT": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticCRT.lean",
+      "sha256": "0584fd18c8a53b7a5d0e23de3fef04c56b69073cb95887ddcdce5b030b2b13fc",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelTail",
+        "AllScalesEPSElliott.Stage2Elliott.SignZeroAndDefect"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticDyadic": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticDyadic.lean",
+      "sha256": "940d6e3a76e70b3b5470c476b60f9a8fd04b0c91add33a683bc5ebdf82558d2f",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticUnsmoothing"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticJointLaw": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticJointLaw.lean",
+      "sha256": "1a9414e5020623a6e03a73d1746d1c8363d8a64f145cb4f8e6ccd6693fc67bba",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelTail",
+        "AllScalesEPSElliott.LowFrequency.ArithmeticBandTransfer"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMoment": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelMoment.lean",
+      "sha256": "d8631059d1759ff25e6a70a13bc6777613aae203ab08873b6f2fa874105fd0ea",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentLocal",
+        "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionPrimeSums"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentDivisor": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentDivisor.lean",
+      "sha256": "e540d347f33648c788d4113b62ea6606ae9f915a861fd47821f865e096ad8578",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentLocal",
+        "AllScalesEPSElliott.LowFrequency.SmoothDeletion"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentLocal": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentLocal.lean",
+      "sha256": "7d2ed60ec5eebc0da1255f03068da7a6487bfcf64c68e52226f35d8e8edfdb19",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauSmoothClassSum",
+        "AllScalesEPSElliott.LowFrequency.SmoothPairTestTransfer"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentRetained": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentRetained.lean",
+      "sha256": "b2314aa70fbfe26963836eed5c81f21efad4b3c44cc9d92df094b2ffcbbdd1dd",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMoment",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentDivisor",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelTail"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelTail": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelTail.lean",
+      "sha256": "6a6883dca1873516ee8f3b316c44a997586b32221ca0463c16110da203d286a8",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauSmoothClassSum",
+        "AllScalesEPSElliott.LowFrequency.SmoothPairTestTransfer"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticPhase": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticPhase.lean",
+      "sha256": "a8280ecf424af88a16560111130ca9046ad5bd367fef6f61236dd49e33a705cc",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticCRT",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticSmoothedCount"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticPrefix": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticPrefix.lean",
+      "sha256": "babd381c9c151a6a2ffee074d40aae738bff2125e0ca612b2b5e6870862a0ef8",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticDyadic",
+        "AllScalesEPSElliott.LowFrequency.TauOddPartBounds",
+        "AllScalesEPSElliott.Assembly.PrefixLocalLimit"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticSmoothedCount": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticSmoothedCount.lean",
+      "sha256": "173fddb04c5f6033fc4271b60893d53ffc480be92fec37967c111397e314fe7b",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticTransfer",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentRetained"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticSmoothing": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticSmoothing.lean",
+      "sha256": "561c0ee6674726e324fd4c9e8bff4e250a2c00acd423145fe08d3a7d057f55b2",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticJointLaw",
+        "AllScalesEPSElliott.LowFrequency.DyadicSmoothing"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticTransfer": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticTransfer.lean",
+      "sha256": "554e750b05c2824932fd271ac6cf19999fd3e705242a6230919eddeeb3038a6c",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticSmoothing"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticUnsmoothing": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticUnsmoothing.lean",
+      "sha256": "bbadf6ddcfcc52d1a88c1ddaae1decc67b1ae86db8bac32c1399cb40acc249d5",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticPhase",
+        "AllScalesEPSElliott.Assembly.FourierAssembly"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauOddPartBounds": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauOddPartBounds.lean",
+      "sha256": "352d8535c693af00dc6416122393ade6beb3045b03fccbad9c8e4bbe675fc1f7",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauOddPartTail"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauOddPartConstant": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauOddPartConstant.lean",
+      "sha256": "16b70b98bfa125971b2b169cde1ea7b3b0de40b9795b7c17e991fd8a53f63d66",
+      "imports": [
+        "AllScalesEPSElliott.Defs"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauOddPartTail": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauOddPartTail.lean",
+      "sha256": "0b02fad1382393c007159b628359e84a964017956c61bdc5a90b340771b0efbf",
+      "imports": [
+        "AllScalesEPSElliott.Defs"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauSmoothClassLaw": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauSmoothClassLaw.lean",
+      "sha256": "d1d789c1ad40b492a7c946a3d921de754da2eb2a4a95fbaaa8041a3a6c8ccb91",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauOddPartTail",
+        "AllScalesEPSElliott.LowFrequency.PrimeJumps"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauSmoothClassSum": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauSmoothClassSum.lean",
+      "sha256": "0757ee050fcbeef777f73aaa3f9e1afbaf0e126dd7371f0466ded4b8467ff1de",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauSmoothClassLaw",
+        "AllScalesEPSElliott.LowFrequency.TauSmoothClasses",
+        "AllScalesEPSElliott.LowFrequency.SmoothPairAggregation",
+        "AllScalesEPSElliott.LowFrequency.SmoothedModel"
+      ]
+    },
+    "AllScalesEPSElliott.LowFrequency.TauSmoothClasses": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/LowFrequency/TauSmoothClasses.lean",
+      "sha256": "84e397f5550c8faed9dd281ebbfee0b9fd7c62fbe558ab294cd510549fc7bfdd",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.SmoothDeletion",
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieveSquarefreeTail"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ArithmeticGraph": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/ArithmeticGraph.lean",
+      "sha256": "21dc4659f1564c97e93073b36b32235f468c77b968c4db00e6d3994d6a5a7fd9",
+      "imports": [
+        "AllScalesEPSElliott.DirectedSpectral.PaddingBackwardInduction",
+        "AllScalesEPSElliott.DirectedSpectral.TraceComparison"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.BlockAverage": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/BlockAverage.lean",
+      "sha256": "f31299e8fece1bf69eca736d8226aceca294e1ce744dff94378138842d2cc699",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.BlockOverlap"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.BlockCorrelation": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/BlockCorrelation.lean",
+      "sha256": "6c0ac37ec304f73e1d151faa59cf5e64483e42c7f68f028058aaae897f9813d0",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GraphTesting"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.BlockOverlap": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/BlockOverlap.lean",
+      "sha256": "d9f7841590563d59f498e4ca83c00bd2ad6fa05fac72ac3cd1b8539cc15a3ba6",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.BlockCorrelation"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.CaseOne": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/CaseOne.lean",
+      "sha256": "bb3f1f08e275ea45c7391ea88bb6509bb3992ad6660bfa6571007ea8f501e38a",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.ElementaryMean",
+        "AllScalesEPSElliott.Stage2Elliott.CaseOneProgression"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.CaseOneProgression": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/CaseOneProgression.lean",
+      "sha256": "bc5a089fc22c637c3fa8f22d22b452e006705c3c36d727a12d3614a115387cd7",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.SignZeroAndDefect"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ChebyshevElementary": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/ChebyshevElementary.lean",
+      "sha256": "abc4c1db903cc99b049415a040d9a68f110dcd7a7477d4a89dd71e835afcbc59",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ClosedIntervals": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/ClosedIntervals.lean",
+      "sha256": "8121be802c511cce0044856b8141209e20a33597f8edf7f2af10323ffd47ef08",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.IntervalCorollary"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.DirectedGraphCorrelation": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/DirectedGraphCorrelation.lean",
+      "sha256": "6579d9455252b858f46b7196215ea877640c5da17fecdf331c1269475927dc94",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.DivisionBudget": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/DivisionBudget.lean",
+      "sha256": "6a6871f9b869ddce4ba0b83e0df8c0759dfe61447aa2bcc07052512256d3740c",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassSupply",
+        "AllScalesEPSElliott.Stage2Elliott.UniformRate"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ElementaryMean": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/ElementaryMean.lean",
+      "sha256": "5335c3b92020277962fc9c251d814a379117539240697dbe6f85cbdbc7005388",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.ElementaryMeanLog",
+        "AllScalesEPSElliott.Stage2Elliott.ElementaryMeanEuler"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ElementaryMeanEuler": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/ElementaryMeanEuler.lean",
+      "sha256": "629027e934d16bd87c82229974b6ab8f4a4d8b3f0a1d7a6b641d5b970223f45e",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.PrimeMassScales"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ElementaryMeanLog": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/ElementaryMeanLog.lean",
+      "sha256": "2d41a574eae098a0feec4a63138304a5316598ff322e5f553aca4262cb337e34",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.ChebyshevElementary"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ElliottScale": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/ElliottScale.lean",
+      "sha256": "65b6847ce2296ab25e84d32c007cf3e5e66e2754d5bde578e2960bc5a4a33cac",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.UniformShortSums"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.FixedRate": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/FixedRate.lean",
+      "sha256": "0eb825e5a4f73dcd4c42d9bfc6d26cdce64bbf893d403d53d06cb4cfb5fe4901",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.RateAssembly"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelection": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelection.lean",
+      "sha256": "49b71172c4d29606efb6b3b4358aa0e550a9cfc910334d2df12d6c3c35680a98",
+      "imports": [
+        "AllScalesEPSElliott.TruncatedPadding.PrimeBands",
+        "AllScalesEPSElliott.TruncatedPadding.MassRetention"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionGeometry": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionGeometry.lean",
+      "sha256": "511964365dc3dedfa5aa196fe59f75fbc72ec6af3db028b256e6b0e95e2fd70f",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassLabels",
+        "AllScalesEPSElliott.HighFrequency.PrimeMassScales"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionGraph": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionGraph.lean",
+      "sha256": "6bb206139e9b450cf5d2dc2f964d2e1c2951f8817495dd6e003e84afc515b891",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionSupply",
+        "AllScalesEPSElliott.Stage2Elliott.ArithmeticGraph"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionPrimeSums": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionPrimeSums.lean",
+      "sha256": "1e4f463d27f6437c117750fc9c0d6cfa8b870899f700a8d6322cacdab4ce1d79",
+      "imports": [
+        "AllScalesEPSElliott.TruncatedPadding.PrimeBands"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionSupply": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionSupply.lean",
+      "sha256": "588db6fb595ca8caf50de16c91bb78885844b9ae170106db34d70bbe3edaefc2",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionPrimeSums",
+        "AllScalesEPSElliott.Stage2Elliott.GoodBandSelection",
+        "AllScalesEPSElliott.HighFrequency.PrimeMassScales",
+        "AllScalesEPSElliott.Stage2Elliott.SignZeroAndDefect"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphCompression": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphCompression.lean",
+      "sha256": "058720184d4b05195acef1c2bf33bb64fcf2a4b1832f3ca3a51f1e996891a228",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.DirectedGraphCorrelation",
+        "AllScalesEPSElliott.Stage2Elliott.GraphRows",
+        "AllScalesEPSElliott.Stage2Elliott.MatrixTransfer"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRows": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRows.lean",
+      "sha256": "8042ed7ccf42d2b34b4390ff5e4a0cbd4059d59eef2f51056b782e70378c3ea0",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GraphRowsEdges",
+        "AllScalesEPSElliott.DirectedSpectral.WeightedSchurAndBlocks"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRowsDegree": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRowsDegree.lean",
+      "sha256": "df5362285a1662271bf35717f7443057706ae5a86dfc9f9b8126d778b766fe84",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassLabels"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRowsEdges": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRowsEdges.lean",
+      "sha256": "633162ae966aec3c925514268a36636365f30ea5eaef80c8b318ad3ae907d9b4",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GraphRowsPadding"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRowsPadding": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRowsPadding.lean",
+      "sha256": "b0467886a789d8064028f9b341f94bc4774a8e25750c3d497fe7ba4217596e22",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GraphRowsDegree"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRowsPrefix": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRowsPrefix.lean",
+      "sha256": "c7c04c915c2c1d19335658757ab40d4f78066d059d9c0b0de63ef7f7812fd6b5",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GraphRowsPadding",
+        "AllScalesEPSElliott.Stage2Elliott.DirectedGraphCorrelation"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphTesting": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphTesting.lean",
+      "sha256": "1d6a121a41cb8431543840c45d61d91bea052c35f15cbf76d815fdd326082745",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GraphCompression"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.IntervalCorollary": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/IntervalCorollary.lean",
+      "sha256": "1e00a55fc0ac2256c722037af49ef6b93e87ae12f609ee7a1455e510c9a8e8a6",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.UniformRate"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.IntervalPhaseDecay": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/IntervalPhaseDecay.lean",
+      "sha256": "85969f6e475fc8c8154717fdd838c33b236cd0c3516791fa398591a3ebe25bff",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.SymmetricElliott",
+        "AllScalesEPSElliott.Community.ClassicalPNTPrimeSumProof",
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieveCRT"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MainTheorem": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MainTheorem.lean",
+      "sha256": "556f8ad4d793341711a1d3cfd1843d872b162a69bac16d9937dd876e9014bf9b",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.SmallDefectRate",
+        "AllScalesEPSElliott.Stage2Elliott.FixedRate",
+        "AllScalesEPSElliott.Community.MertensBridge"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MatrixTransfer": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MatrixTransfer.lean",
+      "sha256": "c3d0668a5be6babe5bc83fc90c5e0b8b2dc04fec0310e406d43a0a4aa5b54fc4",
+      "imports": [
+        "AllScalesEPSElliott.DirectedSpectral.NoncommutingTransfer",
+        "AllScalesEPSElliott.DirectedSpectral.WeightedSchurAndBlocks"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringAndDivision": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringAndDivision.lean",
+      "sha256": "e3da167a759a1025eacb54d0fb42584adddcc5174c2dd64b2252ba3c238fa6eb",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringPartial",
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringFull",
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringError"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringError": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringError.lean",
+      "sha256": "1ae2ed5b971a2324bb6f12bf8a5bbbaa301ff1436a7cb3fa9474cfffa6ea0194",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringTerms"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringExpansion": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringExpansion.lean",
+      "sha256": "a7251345a6414f3dd87aace8f6d30a3b841dab9492e0360e9bb7053859333408",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.DirectedGraphCorrelation",
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassLabels",
+        "AllScalesEPSElliott.HighFrequency.RoughMRT"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringFibers": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringFibers.lean",
+      "sha256": "7afdf3e9a4138965ea2c5327f966c5de4f156e67d03f84192548677bd1dfeb2a",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringGeometry",
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassGraph"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringFull": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringFull.lean",
+      "sha256": "2402aae778c1e8d51bbe1fa51e29d14dbcadabe188c7adab5e1b675e2a85ca43",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringTerms"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringGeometry": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringGeometry.lean",
+      "sha256": "de570bf49e7deb1d353a74a2c91c5754d53172f42721fa44316372dc8dedb341",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringExpansion"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringPartial": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringPartial.lean",
+      "sha256": "c97073ebec8c01744ae7b750e843c30cb3abd3f06e2523689caf0530e1ffc99d",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringTerms",
+        "AllScalesEPSElliott.Stage2Elliott.RoughMovingCorrelation",
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassDivisors"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringTerms": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringTerms.lean",
+      "sha256": "75593e93cb4fab8f89c7485d3d38b26db96bebffb2ee62b7c2d839f5ee149a74",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringFibers",
+        "AllScalesEPSElliott.TruncatedPadding.NonCoprimeError",
+        "AllScalesEPSElliott.Stage2Elliott.CaseOneProgression",
+        "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionGeometry"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ProgressionBounds": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/ProgressionBounds.lean",
+      "sha256": "931de1137bcc3d805e4183f3bdb7da5a873128d0c97d6900ec428a9765913458",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.CaseOneProgression",
+        "AllScalesEPSElliott.Stage2Elliott.ElliottScale",
+        "AllScalesEPSElliott.LowFrequency.SmoothPairSieveCRT"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.RateAssembly": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/RateAssembly.lean",
+      "sha256": "d523dd505bae100d79e107d1e457d34c08545929eb5bdf087b9742fdba039167",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.UniformRate",
+        "AllScalesEPSElliott.Stage2Elliott.CaseOne"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.RoughMRTScale": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/RoughMRTScale.lean",
+      "sha256": "9cb791ec5e73c5d5b6f04bb85c18351f7529eb2dac90b1e7ee1010133dd3c864",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.ElliottScale",
+        "AllScalesEPSElliott.Stage2Elliott.SignZeroAndDefect"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.RoughMovingCorrelation": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/RoughMovingCorrelation.lean",
+      "sha256": "3a3736fd19a0ec19b1b65c9993f1cabe5f5e8a1ed284647b3738189ee1aa6c41",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.RoughMRTScale",
+        "AllScalesEPSElliott.HighFrequency.RoughShiftCorrelation"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SignZeroAndDefect": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SignZeroAndDefect.lean",
+      "sha256": "73a40a2aa7e0a02676ca4737ceba7b591c2d5b7a5b89c1d39061b0fecd079176",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SmallDefectRate": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SmallDefectRate.lean",
+      "sha256": "eb6aa5ca68a92cf5b7fddf7e35673da9dfa1a9993782126e348bacc06ba7b2ef",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.SpectralCorrelation",
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringAndDivision",
+        "AllScalesEPSElliott.Stage2Elliott.DivisionBudget"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SpectralBin": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SpectralBin.lean",
+      "sha256": "171bf7916b18ccae2d115c4929e86a436db12e683988f4568d12734af1de3d70",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.BlockAverage",
+        "AllScalesEPSElliott.Stage2Elliott.GraphRowsPrefix"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SpectralCorrelation": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SpectralCorrelation.lean",
+      "sha256": "324239ac726344c3561467504d0cb5928df2d4ddfe5b6eadde7c24e33d9aad22",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.SpectralBin",
+        "AllScalesEPSElliott.Stage2Elliott.SpectralSumScale"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SpectralScales": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SpectralScales.lean",
+      "sha256": "f6e795e283a75b9ae0cbafc1004f55e8d38299fbac615ec70d4a49cbb22ad2ce",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.ArithmeticGraph",
+        "AllScalesEPSElliott.TruncatedPadding.PrimeBands"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SpectralSumScale": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SpectralSumScale.lean",
+      "sha256": "2a4ed7551cf6da093a5a800295cea34dce3b0694f6e32d61178065d5a56bc254",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.SpectralScales"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.StageOneHighFrequency": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/StageOneHighFrequency.lean",
+      "sha256": "38ed6cc33b8468f396d731545925ab5253a3108208a23b0f87a6b33b59206e09",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.MainTheorem",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticPrefix",
+        "AllScalesEPSElliott.Community.ClassicalPNTPrimeSumProof"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SymmetricCentering": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SymmetricCentering.lean",
+      "sha256": "fcc8015c7d6e6b129faf1e444c7d6ef311ee3f58f1f518b480f7f7a9a9fe3b7d",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.SymmetricRoughShift",
+        "AllScalesEPSElliott.Stage2Elliott.MovingCenteringAndDivision"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SymmetricElliott": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SymmetricElliott.lean",
+      "sha256": "9617214c501de1a60a3e9e7195174be9e325c432363e2fd220915a25413fa249",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.SymmetricCentering",
+        "AllScalesEPSElliott.Stage2Elliott.MainTheorem",
+        "AllScalesEPSElliott.Stage2Elliott.ClosedIntervals"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SymmetricRoughShift": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/SymmetricRoughShift.lean",
+      "sha256": "f954c917732932d81277033be11470caa68babc94314948dfb1963b07603a1ae",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.RoughMovingCorrelation"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMass": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMass.lean",
+      "sha256": "ded938932848af81496b3ce8fc52b389cb35828dd34ea85e3004bc92490c1e7b",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.GoodBandSelection",
+        "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionPrimeSums",
+        "AllScalesEPSElliott.HighFrequency.PrimeMassScales"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassDivisors": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassDivisors.lean",
+      "sha256": "e26c6137b12ccbd6476115b4af679142ef77fc7ad9fb0538fd2d8ad4fb284690",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassLabels"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassGraph": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassGraph.lean",
+      "sha256": "f6cf73727e3368b3861358e8742d0ea417b07edd3a9bc10fe9564334560bcb17",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassLabels",
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMass"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassLabels": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassLabels.lean",
+      "sha256": "433d0507aebd978153eaf927ce297d4dd31f1ee00432b0f5a931aa51692b60e1",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.ArithmeticGraph",
+        "AllScalesEPSElliott.Stage2Elliott.SignZeroAndDefect"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassSupply": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassSupply.lean",
+      "sha256": "8d49fcdb4f53c1b468cb8a6e6c8f2e83a196b2d12b7d88983bdd795b55938999",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassGraph",
+        "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionGraph"
+      ]
+    },
+    "AllScalesEPSElliott.Stage2Elliott.UniformRate": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/Stage2Elliott/UniformRate.lean",
+      "sha256": "4467016891b688380484ed47e11d2b6e4649c09568589d4b4dc7059499622587",
+      "imports": [
+        "AllScalesEPSElliott.Stage2Elliott.ProgressionBounds"
+      ]
+    },
+    "AllScalesEPSElliott.TruncatedPadding.MassRetention": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/TruncatedPadding/MassRetention.lean",
+      "sha256": "8fb0feeb402244b64688037b794e77c2835cdbc928a42ecad2de2dfe32897582",
+      "imports": [
+        "AllScalesEPSElliott.LiteratureInputs"
+      ]
+    },
+    "AllScalesEPSElliott.TruncatedPadding.NonCoprimeError": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/TruncatedPadding/NonCoprimeError.lean",
+      "sha256": "329d34b5a493f2d01a16c5927b5ae0d4bbb5907bb6710d8f0ed139fec897178b",
+      "imports": []
+    },
+    "AllScalesEPSElliott.TruncatedPadding.PrimeBands": {
+      "origin": "visio",
+      "path": "lean/AllScalesEPSElliott/TruncatedPadding/PrimeBands.lean",
+      "sha256": "a59326be9940ad8a390db32be7aed97cb76a9547d6854b53f21e81adb2d373f5",
+      "imports": [
+        "AllScalesEPSElliott.HighFrequency.CorrelationScales"
+      ]
+    },
+    "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/BorelCaratheodory.lean",
+      "sha256": "f1675c12ecb682002d2f610ca4ae62ee10ba2e3e3a9ffcfd841063b3394f5c20",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/PhragmenLindelof.lean",
+      "sha256": "67691861e774788b512281ec61310c92de67f62bd34523ceb15e79e83d7dc5c0",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.CubicExponentialSum": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/CubicExponentialSum.lean",
+      "sha256": "a99fcda9c110108a3ecbe92f38bc937d23ec584540c988b11d7242da2986fc03",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/EntireFunctions/Order.lean",
+      "sha256": "27fbe7f70dce47c28ebdcf1c76132d8dfaa17be5ad45175fbb9083fe00538d70",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.Gamma.Basic": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/Gamma/Basic.lean",
+      "sha256": "4534a7cc4fa715479221691c5cebac13eb53483dd24993fe644849616f001aa7",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/Gamma/Stirling.lean",
+      "sha256": "613307d2d1d748e52812caf43157589b11be834550f242f376afaa7b67cf7e14",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+        "AnalyticNumberTheory.AnalyticTools.Gamma.Basic"
+      ]
+    },
+    "AnalyticNumberTheory.AnalyticTools.Summation.Abel": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/Summation/Abel.lean",
+      "sha256": "0969f7a1aa6680fd039703d0b73377a21c0e722c56263da397a5eb4c38846d73",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/Summation/DyadicBlocks.lean",
+      "sha256": "e5ce617e2b78ce7ed6fdc90d5f60e2d1840417685267f65175b92905c44c454e",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/Summation/EulerMaclaurin.lean",
+      "sha256": "bf1bdaff614fafc7fe0dac894a0f08b9a1552f753b08298e2c4e1a5591f24f37",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.Summation.Poisson": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/Summation/Poisson.lean",
+      "sha256": "6343d5098901257e48fbfd8cebf2dac59158569a97f419cb89d451bfcfe3d941",
+      "imports": []
+    },
+    "AnalyticNumberTheory.AnalyticTools.Transforms": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/AnalyticTools/Transforms.lean",
+      "sha256": "8a4d3eaf8eb02ad874c544074ea85349ef3b8fcdc4e5c1d8702af366adf23bec",
+      "imports": []
+    },
+    "AnalyticNumberTheory.DirichletLFunctions.CharacterSums": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletLFunctions/CharacterSums.lean",
+      "sha256": "f23bfe168a09e8d5e379eebb4a6315aed0f046ca87b4ac40de08eab9ba137302",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "AnalyticNumberTheory.DirichletSeries.Convergence"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletLFunctions.Characters": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletLFunctions/Characters.lean",
+      "sha256": "5c3cb150687af4166c9a9782c1fa41ba73518a7bd9e54b7d70aa45def31c795a",
+      "imports": []
+    },
+    "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletLFunctions/FunctionalEquation.lean",
+      "sha256": "72b6ae87751a35f2d7bff38ef5cd0ab7e9b86fa545e354510d96878ba6e065c6",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+        "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+        "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximation": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletLFunctions/PeriodicApproximation.lean",
+      "sha256": "a020697702d2a057ac54a0aed1638ef2d22face29b175cc4444efaaf98c020b6",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation",
+        "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletLFunctions.VinogradovGrowth": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletLFunctions/VinogradovGrowth.lean",
+      "sha256": "424c830229f507e89e81870ae77ef4e50fb7c70289527f05ebd19042baeea38c",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradov",
+        "AnalyticNumberTheory.DirichletLFunctions.WeylBound"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletLFunctions.VinogradovStrips": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletLFunctions/VinogradovStrips.lean",
+      "sha256": "b33d48515dbc56bd38ae0cef3c09416c1905233aa30df848a6ebd46d31d995c4",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradovStrips",
+        "AnalyticNumberTheory.DirichletLFunctions.VinogradovGrowth"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletLFunctions.WeylBound": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletLFunctions/WeylBound.lean",
+      "sha256": "5def57ce2967ad1996e0ec22eb6ad06b6002b1402d12326f81b424622c1aba06",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.HurwitzWeyl",
+        "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximation",
+        "AnalyticNumberTheory.DirichletLFunctions.Characters"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletLFunctions/ZeroFreeRegion.lean",
+      "sha256": "a4b512a8b56401fb2858960567bfdd65a162b00dda052dc31f6abcee6bbc9373",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+        "AnalyticNumberTheory.DirichletSeries.EulerProduct",
+        "AnalyticNumberTheory.DirichletSeries.Operations",
+        "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+        "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+        "AnalyticNumberTheory.DirichletLFunctions.Characters",
+        "AnalyticNumberTheory.DirichletLFunctions.CharacterSums",
+        "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletSeries.Convergence": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletSeries/Convergence.lean",
+      "sha256": "b709771e9d0cc068f9c8708dbb8c048fd8055de9e90850858d6e60e1a2b22458",
+      "imports": []
+    },
+    "AnalyticNumberTheory.DirichletSeries.EulerProduct": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletSeries/EulerProduct.lean",
+      "sha256": "35c6b779637e837ae30f9d509ecf4694b490d1dafc0a6621430848ff03236b0c",
+      "imports": []
+    },
+    "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletSeries/HalfIntegerPerron.lean",
+      "sha256": "44f75191ce8b487869dd22f1d07cadc27587415b2d3a2009ff8c5db72916d030",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "AnalyticNumberTheory.DirichletSeries.Perron"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletSeries.Operations": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletSeries/Operations.lean",
+      "sha256": "f93692ac989ae58171fab8a3a2f67e2ff09812dadaef59e51476978cf41609b3",
+      "imports": []
+    },
+    "AnalyticNumberTheory.DirichletSeries.Perron": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletSeries/Perron.lean",
+      "sha256": "1bcd9b6f7c7e8be9b123cac393a6376fc285ad5c7ab9e7cfcb4ff538c8fe32de",
+      "imports": [
+        "AnalyticNumberTheory.DirichletSeries.Convergence"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletSeries.PerronRectangle": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletSeries/PerronRectangle.lean",
+      "sha256": "d1893973ea2caaa5a4ba55a073ed8d1553de42b17f71dc28f49abd4a69722dfd",
+      "imports": [
+        "AnalyticNumberTheory.DirichletSeries.Perron"
+      ]
+    },
+    "AnalyticNumberTheory.DirichletSeries.VerticalOrder": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/DirichletSeries/VerticalOrder.lean",
+      "sha256": "7b6efbdd72168983025bb22ddf0ba1926f466ae806db9b97ea7e339f37b6e242",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+        "AnalyticNumberTheory.DirichletSeries.Convergence"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.DifferencingBounds": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/DifferencingBounds.lean",
+      "sha256": "3100049b3c1a1949a4ffe0ebcb106a69269efa5405738f7959de12cbf80a169a",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+        "AnalyticNumberTheory.ExponentialSums.VanDerCorput"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.HigherLogarithmicBlocks": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/HigherLogarithmicBlocks.lean",
+      "sha256": "211828ef34fb09c0b80e42a7dd96b6789f8c0fc8a2dd84028138458f3e17e718",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.LogPhaseDifferences",
+        "AnalyticNumberTheory.ExponentialSums.DifferencingBounds"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/LinearAndWeyl.lean",
+      "sha256": "ce73f940224381706a2b4d17b7143082be6299bad7d4c8f15f6099ad1aff33a1",
+      "imports": []
+    },
+    "AnalyticNumberTheory.ExponentialSums.LogPhaseDifferences": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/LogPhaseDifferences.lean",
+      "sha256": "3db8a02964e0aa0f09d311f5b2b84296f702d908214fe0f666e8a8731c2f8bf9",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+        "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.LogarithmicBlocks": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/LogarithmicBlocks.lean",
+      "sha256": "768d3cc401ae5d49e076dc287904006510ec4cd3a7cc7397a0535dc1b2025332",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases",
+        "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/LogarithmicPhases.lean",
+      "sha256": "9ca6211e5df10a36c29ca358b44e96cc582a166cbc44daec6d6ef4f7d51d64ba",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VanDerCorput"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VanDerCorput": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VanDerCorput.lean",
+      "sha256": "58979d5ee112bece2fe79052bbd50081d055d73cf9bf5809323058940d48257f",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Summation.Poisson"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovAffine": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovAffine.lean",
+      "sha256": "18c34502d0a569760d27324fbd3419dec3e74493c68c75b53bb1ac1c25842838",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovShiftedCounts"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearBounds": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovBilinearBounds.lean",
+      "sha256": "24aee18530fb3715f0b0829932f98468b81181630c039db001560251a6301d32",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLinearKernels"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearSums": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovBilinearSums.lean",
+      "sha256": "ce1d5f5f98c9d7fa4d0905339dc6d11ca17da4a752d5157d8119ac96b3c26b3a",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovAffine",
+        "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovConditionedCount": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovConditionedCount.lean",
+      "sha256": "10bd8958a42da6617741ab605a5f40232ae80f3ba55acdae761ce5bed1951f08",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovAffine",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovCongruences"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovCongruenceRoots": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovCongruenceRoots.lean",
+      "sha256": "f1f45fbb566bb72eec3e5d584a6929f6aab951b244644bd50c0a9d317cc2b05b",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovDiagonal"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovCongruences": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovCongruences.lean",
+      "sha256": "9091006bcd6003c8b243a3df096d0101870d38341b930dfa0281f2f5d964aca6",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovCongruenceRoots"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovDegreeBounds": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovDegreeBounds.lean",
+      "sha256": "5aefdcc496071e6a4afb35508e0e96b9b502d20379d7a97b1a45236e02804e88",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovIteration"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovDiagonal": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovDiagonal.lean",
+      "sha256": "e3afa830fe4811e5c02cbb3ab4f0bb4ee26d1e6935599927b7be4be49d365198",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovMeanValue"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovIteration": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovIteration.lean",
+      "sha256": "629a28c5471f6b454c0c6108e84746655071e0c4d5daa2ab827df9a5ddf12ad0",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovRecursion",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovScale"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovLinearKernels": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovLinearKernels.lean",
+      "sha256": "ed84bea9ccd329329cee26de7e7c5083de4cb048f3df63da0f2c97570145c0b6",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearSums"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovLogBilinear": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovLogBilinear.lean",
+      "sha256": "6af8fab14deda22195d02d9e08a1d7ee3407e2605c782d474a51949e64b9e138",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearBounds",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLogCoefficients"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovLogBlocks": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovLogBlocks.lean",
+      "sha256": "4fad057c75844e17d288c764d7c210cc4748a25cdf1139c63a6481a15f7dfbc4",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLogBilinear",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLogShifts",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovDegreeBounds"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovLogCoefficients": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovLogCoefficients.lean",
+      "sha256": "4f5bbd6750874b6c6fd67ef44cf348f8c6e3878338636a19ce0a83e93e14e77a",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLinearKernels",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLogTaylor"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovLogShifts": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovLogShifts.lean",
+      "sha256": "3c7f7c9a74d4164e3261c7ae6cd096679c1cfb6561e43caa19d512eab1109df8",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLogTaylor"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovLogTaylor": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovLogTaylor.lean",
+      "sha256": "b4fb424486429d23f456191f93a413ac5bbafaa694dc66209893f7c06fd32f50",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearSums"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovLogarithmicSums": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovLogarithmicSums.lean",
+      "sha256": "a51544bb3a99feac822d447547f2569045850e476ffbdc6471e54673de1d3bfd",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLogBlocks",
+        "AnalyticNumberTheory.ExponentialSums.HigherLogarithmicBlocks"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovLowerBounds": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovLowerBounds.lean",
+      "sha256": "fa3b21c2f1735de0a1239d4ddca6a4dc4edc5dd39968a1b5c392445f479365aa",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovDiagonal"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovMarking": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovMarking.lean",
+      "sha256": "694fbb0d483c7adbd49df2e4c40d810874e554673d98e3c8537b20e421b27cc0",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovNonsingular"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovMeanValue": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovMeanValue.lean",
+      "sha256": "741ff2cb9af97fffd28b3ce19f96a356cf756f320deea1551b73099cd4d378f5",
+      "imports": []
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovMixedMoments.lean",
+      "sha256": "1345fbab9424667d0b1252c602b5b2650153cce03927b110673eeb72d2da6321",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovTorus"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovNonsingular": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovNonsingular.lean",
+      "sha256": "b69566344a282101ebea78e7d86f08542760405a795960bca7b6f22c3d531357",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovConditionedCount",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovRecursion": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovRecursion.lean",
+      "sha256": "b036cdb29b8e4b6ba36cbba39f81b0c935de8e6c36b3a729f29f2e58bc706dec",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovMarking",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovSingular"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovScale": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovScale.lean",
+      "sha256": "046a09fc81686535865a7010931c67187a9948ebae00a2efc8e2620e8cd3d24a",
+      "imports": []
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovShiftedCounts": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovShiftedCounts.lean",
+      "sha256": "0826ece62584cdd7f5ee464edff9bafdb9980103d471bffbaacb3eb1fdbeacef",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLowerBounds"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovSingular": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovSingular.lean",
+      "sha256": "7c6f2cd1e464c60f97f2cbda121703702d5dd1d789ae208d039c5cd82caafae3",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments",
+        "AnalyticNumberTheory.ExponentialSums.VinogradovAffine"
+      ]
+    },
+    "AnalyticNumberTheory.ExponentialSums.VinogradovTorus": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/ExponentialSums/VinogradovTorus.lean",
+      "sha256": "53f80013f1a9580201a00a28df6d739a91a2bc078ed58398e38355fa10613f7e",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovShiftedCounts"
+      ]
+    },
+    "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/PrimeDistribution/ArithmeticProgressions.lean",
+      "sha256": "cfba1b4cfbbd932b7e0f1920669ffd5f404802c67a4355141be61efe9ab799c4",
+      "imports": [
+        "AnalyticNumberTheory.DirichletSeries.PerronRectangle",
+        "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "AnalyticNumberTheory.DirichletSeries.Perron"
+      ]
+    },
+    "AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/PrimeDistribution/CharacterLogDerivRectangle.lean",
+      "sha256": "95fd6aa83bb76d0a3284248115439c8d4a2fffa35754dfedea75d3bfa4bbabfe",
+      "imports": [
+        "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion"
+      ]
+    },
+    "AnalyticNumberTheory.PrimeDistribution.Chebyshev": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/PrimeDistribution/Chebyshev.lean",
+      "sha256": "15d5e15270646d017b89d8a6417339cda491c54c872be154552ab8afd6e7c2bd",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin"
+      ]
+    },
+    "AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/PrimeDistribution/PrimeNumberTheorem.lean",
+      "sha256": "ee8511caba3ccf1e68a2cc7065ee5068228f7fdd0d7f77a75e0325cf60ecc247",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+        "AnalyticNumberTheory.DirichletSeries.Operations",
+        "AnalyticNumberTheory.DirichletSeries.Perron",
+        "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+        "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+        "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+        "AnalyticNumberTheory.PrimeDistribution.TwistedPerron"
+      ]
+    },
+    "AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/PrimeDistribution/SiegelWalfisz.lean",
+      "sha256": "b26ee7982050ef047798f5e34d503c679a872640d2a8b69f242e30edc71a89e6",
+      "imports": [
+        "AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem",
+        "AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion"
+      ]
+    },
+    "AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/PrimeDistribution/SiegelWalfiszRegion.lean",
+      "sha256": "695c82fd1956b227b86f6ae6e5662b87cf7920cdf3182705ef7b853aa57707d6",
+      "imports": [
+        "AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle"
+      ]
+    },
+    "AnalyticNumberTheory.PrimeDistribution.TwistedPerron": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/PrimeDistribution/TwistedPerron.lean",
+      "sha256": "1070ff0058c91fe0c18790c5b38f4878ec1da00441566c8f1077ab60547b505c",
+      "imports": [
+        "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron",
+        "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/AsymptoticsAndMeans.lean",
+      "sha256": "6e0b7f6c1c18d825c256a82837fee8822051ead6870217c03eb922df372cd65a",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Transforms",
+        "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+        "AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.FunctionalEquation": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/FunctionalEquation.lean",
+      "sha256": "9625ae4a756418e5c4834cc822b79787bff81a3e4652907ff705f002cac7dc5c",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Transforms",
+        "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+        "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+        "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+        "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/HurwitzApproximation.lean",
+      "sha256": "69f90a93fb81ea1babcbe444714924e8a54c1b05853bc6043acea5b9c2024baa",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradov": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/HurwitzVinogradov.lean",
+      "sha256": "ce5c6fbc25968b4d936e9a87019a5ee37a10b79a0bc887b661d20811dbbff5b0",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradovBlocks",
+        "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradovBlocks": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/HurwitzVinogradovBlocks.lean",
+      "sha256": "7d3d1e7399f28e507de28b7a0897f554828b3f173e958a35ca4c0d8aac550505",
+      "imports": [
+        "AnalyticNumberTheory.ExponentialSums.VinogradovLogarithmicSums",
+        "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovGrowth",
+        "AnalyticNumberTheory.AnalyticTools.CubicExponentialSum"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradovStrips": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/HurwitzVinogradovStrips.lean",
+      "sha256": "2aa0fe0861aa14a1c77ea56c178ce198431e0ffa9f4bdd1b9804bb9f4c4f6bae",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradov"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.HurwitzWeyl": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/HurwitzWeyl.lean",
+      "sha256": "533325b8e23cf23f6aa0df012e4b8ab2690ee2a836f723cc3a02e47235c4d07a",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation",
+        "AnalyticNumberTheory.ExponentialSums.LogarithmicBlocks",
+        "AnalyticNumberTheory.AnalyticTools.Summation.Abel"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.LogarithmicBlockGrowth": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/LogarithmicBlockGrowth.lean",
+      "sha256": "cc31297eb309d04e2bf3050c4cf2b7047600a289a603d7309075d21db4dc5f1d",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans",
+        "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases",
+        "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+        "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.PoleAndBounds": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/PoleAndBounds.lean",
+      "sha256": "4490339684986fe5f9449edb16c7ff86c9dbfa4dffd55dd56e13b03eac4db54c",
+      "imports": [
+        "AnalyticNumberTheory.AnalyticTools.Transforms",
+        "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+        "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+        "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+        "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+        "AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+      ]
+    },
+    "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovGrowth": {
+      "origin": "visio",
+      "path": "lean/Vendor/AnalyticNumberTheory/AnalyticNumberTheory/RiemannZeta/VinogradovKorobovGrowth.lean",
+      "sha256": "5ceb812ccf43a143fc92785fed719bdd78038fda2d2e5ea8fecc016ba700edb4",
+      "imports": [
+        "AnalyticNumberTheory.RiemannZeta.LogarithmicBlockGrowth"
+      ]
+    },
+    "CommunityInputs122": {
+      "origin": "notes",
+      "path": "lean/CommunityInputs122.lean",
+      "sha256": "001a4c19f50fecbdcc1f821e00d8ca89ff8276755566abae4fd1a24c63b4684e",
+      "imports": [
+        "ElliottCommunity108",
+        "Conjectures.Erdos.EpsMarkedSmoothPairUnsmoothing",
+        "Conjectures.Erdos.EpsMarkedJointKernelTransfer",
+        "Conjectures.Erdos.EpsPrimeValuationMoment",
+        "Conjectures.Erdos.EpsExceptionalProductKernelTransfer"
+      ]
+    },
+    "Conjectures.Erdos.EpsExceptionalProductKernelTransfer": {
+      "origin": "community",
+      "path": "lean/Conjectures/Erdos/EpsExceptionalProductKernelTransfer.lean",
+      "sha256": "d9dbd25b324fca82fdd9e197b2d602b865060bcf4c5d93fa916526daace945b0",
+      "imports": []
+    },
+    "Conjectures.Erdos.EpsMarkedJointKernelTransfer": {
+      "origin": "community",
+      "path": "lean/Conjectures/Erdos/EpsMarkedJointKernelTransfer.lean",
+      "sha256": "5a91be47e312495f462412816c9ce51b7bd6183c1285d22438a9e476a14428cb",
+      "imports": []
+    },
+    "Conjectures.Erdos.EpsMarkedSmoothPairUnsmoothing": {
+      "origin": "community",
+      "path": "lean/Conjectures/Erdos/EpsMarkedSmoothPairUnsmoothing.lean",
+      "sha256": "836a220ee405f5617c46f4119787b97e0d96a48c4fe676b74c78b8b6a801f365",
+      "imports": []
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential.lean",
+      "sha256": "33da941fecb8025f7c2d4f415823f434773e3a32d3039bbbfadccb9564ee5e3c",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P056"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P001": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P001.lean",
+      "sha256": "cb40202a23c10eb1c84f4fc25bca5a9240d4d71ec0709c0ac4392b24f6dda1ee",
+      "imports": []
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P002": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P002.lean",
+      "sha256": "1cea2774c7335065d46bdc610f5d689583380df02aa628cf3e1b0366727237fd",
+      "imports": []
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P003": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P003.lean",
+      "sha256": "75eee35691796463b3308ce7d5f2f3d04437b9ecb241b4c62bb928c42d9c6076",
+      "imports": []
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P004": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P004.lean",
+      "sha256": "d6a5403dda5a5159816d3a383025502e495ea98a382925e4eb2346fa9a9e7ba7",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P003"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P005": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P005.lean",
+      "sha256": "96c2fd4c0c4c4161e233640888cc73d00e5c2c6995dbd9cd48b1a787e09eb5b7",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P004"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P006": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P006.lean",
+      "sha256": "3126b3431abd8c0d727abd60de44dbbabd9737e083df9f7637ee4178b4f9c790",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P002"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P007": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P007.lean",
+      "sha256": "cb79a20129d8cceeb42efc795fa6d9e149b217943b0c06772a0820d8dc7ce161",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P002"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P008": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P008.lean",
+      "sha256": "26777cfa439c3b08f10e460d185dd28e023d9dc12669a8cc352588ffff4fd50b",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P002"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P009": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P009.lean",
+      "sha256": "4c80bbcb76e457e8c67bcdc2608de2cfef70b1f87067b5a58a40e042de3ea533",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P002"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P010": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P010.lean",
+      "sha256": "db1cc0efd88bab0b4a5cd82d94117f51ca9feb3b8b2efca072e82534cbc28808",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P005"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P011": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P011.lean",
+      "sha256": "ec8caa5f00fd97f279630dad6f69735c09d6ea376b2e997c34a9794831eac6ae",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P005",
+        "Conjectures.Erdos.EpsMrtShortExponential.P010"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P012": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P012.lean",
+      "sha256": "ed20f7f3d731272d085b85faa5869abda8d15fb8fd84f306f2975b143705dad4",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P002",
+        "Conjectures.Erdos.EpsMrtShortExponential.P006"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P013": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P013.lean",
+      "sha256": "2c5b4aa0e937b38a0108e429d5c25115816bdf076259fca607af400c35619562",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P007"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P014": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P014.lean",
+      "sha256": "49f4f1d89ed9c331d7d8df5fcb42b8425d174f4d837e12f77ff975ff2e19a94a",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P002",
+        "Conjectures.Erdos.EpsMrtShortExponential.P009"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P015": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P015.lean",
+      "sha256": "a9412755e957bc4e378b14e8c5c8e6ed8df599b86168b53be1c10496100549d5",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P002",
+        "Conjectures.Erdos.EpsMrtShortExponential.P009",
+        "Conjectures.Erdos.EpsMrtShortExponential.P014"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P016": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P016.lean",
+      "sha256": "44d3a3d0d33e1a2aeb768094ca811dba5f4e954267450e3ba5579a8c133bef8b",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P011"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P017": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P017.lean",
+      "sha256": "8376c910ff5a4c2400179a1a587b84f16ec59394e6b2fee8fcc1a3a30737bbab",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P011",
+        "Conjectures.Erdos.EpsMrtShortExponential.P016"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P018": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P018.lean",
+      "sha256": "1822f5a343dd478de60e79c98f72931a06b4feb8d2e86f47f3d3a46c0233cb3a",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P011",
+        "Conjectures.Erdos.EpsMrtShortExponential.P017"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P019": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P019.lean",
+      "sha256": "ed672cf0b3e28be4804794622fd291b6f9474b70f0d92e67c7da4763a9c93c7a",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P012",
+        "Conjectures.Erdos.EpsMrtShortExponential.P013"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P020": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P020.lean",
+      "sha256": "b91ad0dd6248001bb9b77a41238afef258cd526b0c849383f6d996406f69ce6e",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P002",
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P007",
+        "Conjectures.Erdos.EpsMrtShortExponential.P012",
+        "Conjectures.Erdos.EpsMrtShortExponential.P013",
+        "Conjectures.Erdos.EpsMrtShortExponential.P015",
+        "Conjectures.Erdos.EpsMrtShortExponential.P018",
+        "Conjectures.Erdos.EpsMrtShortExponential.P019"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P021": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P021.lean",
+      "sha256": "7b29aa7531bbfc2fc35e747a33290e4d11071eebe4f21043a5536f89a11568bc",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P007",
+        "Conjectures.Erdos.EpsMrtShortExponential.P019",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P022": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P022.lean",
+      "sha256": "eb13ae780ce4f9144eb75ff75c5dca02e05bd6bb9e8155a5f713c5f99c7982d3",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P018",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P023": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P023.lean",
+      "sha256": "fb0764e0dd9809a248d4e2b107c841392934dc76ddf75f94f027a58cda39f868",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P018",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P022"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P024": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P024.lean",
+      "sha256": "6ceb941d7cebd82305827571509f7e3916c9a928034534d75c017542b9f8e1a3",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P018",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P023"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P025": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P025.lean",
+      "sha256": "1363cf4f176a72932235ef77d379eb951b39f6e25f71d38eca830e67c8f043a9",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P019",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P021"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P026": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P026.lean",
+      "sha256": "8f548950cc8a35b718a41300bf04841e6ddd3672cea373e3b0e5a601952efa80",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P002",
+        "Conjectures.Erdos.EpsMrtShortExponential.P007",
+        "Conjectures.Erdos.EpsMrtShortExponential.P008",
+        "Conjectures.Erdos.EpsMrtShortExponential.P009",
+        "Conjectures.Erdos.EpsMrtShortExponential.P013",
+        "Conjectures.Erdos.EpsMrtShortExponential.P015",
+        "Conjectures.Erdos.EpsMrtShortExponential.P019",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P021",
+        "Conjectures.Erdos.EpsMrtShortExponential.P024",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P027": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P027.lean",
+      "sha256": "c077a5aeb5ba6a916674aca1335d8b4ed0524ed4626b95530546dc8084e9ae81",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P002",
+        "Conjectures.Erdos.EpsMrtShortExponential.P008",
+        "Conjectures.Erdos.EpsMrtShortExponential.P015",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P028": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P028.lean",
+      "sha256": "e849bcfab8d375408cbd7c826939081d3367d6a90cd1735d17801627681a7514",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P002",
+        "Conjectures.Erdos.EpsMrtShortExponential.P008",
+        "Conjectures.Erdos.EpsMrtShortExponential.P015",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026",
+        "Conjectures.Erdos.EpsMrtShortExponential.P027"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P029": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P029.lean",
+      "sha256": "73c5c4281ce5d26c244cd5a82625bcf9685b815c257b162e3440608f277e0d5d",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P002",
+        "Conjectures.Erdos.EpsMrtShortExponential.P008",
+        "Conjectures.Erdos.EpsMrtShortExponential.P015",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026",
+        "Conjectures.Erdos.EpsMrtShortExponential.P028"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P030": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P030.lean",
+      "sha256": "baf8bc7f0dbd37e9e26abd851d3a145c442cbe996e0f9091dca2be39ddab7a0c",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P019",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P031": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P031.lean",
+      "sha256": "ccf2cc21b71ae91e5ae171b80bd840f38219312d54b8dddf75b4da811a2bfbc8",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P007",
+        "Conjectures.Erdos.EpsMrtShortExponential.P008",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P029",
+        "Conjectures.Erdos.EpsMrtShortExponential.P030"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P032": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P032.lean",
+      "sha256": "900aa4b13ec3d7aafcdb4bac18a95d65d0f105e08dcb81208996f62d111fa203",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P007",
+        "Conjectures.Erdos.EpsMrtShortExponential.P009",
+        "Conjectures.Erdos.EpsMrtShortExponential.P012",
+        "Conjectures.Erdos.EpsMrtShortExponential.P013",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P021",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026",
+        "Conjectures.Erdos.EpsMrtShortExponential.P030",
+        "Conjectures.Erdos.EpsMrtShortExponential.P031"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P033": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P033.lean",
+      "sha256": "83d297f31bf168b5cb2dcb0ca1c82c8a54b4eb252531e6204f682d8fedaf6ece",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P012",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026",
+        "Conjectures.Erdos.EpsMrtShortExponential.P030",
+        "Conjectures.Erdos.EpsMrtShortExponential.P031",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P034": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P034.lean",
+      "sha256": "d80b982313404b2f4cfd58499aed0950a6dcbf271174468d2703c546c6970470",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P012",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026",
+        "Conjectures.Erdos.EpsMrtShortExponential.P030",
+        "Conjectures.Erdos.EpsMrtShortExponential.P031",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P035": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P035.lean",
+      "sha256": "e1d5e9d20afa1525ac15c894da60f897ac3ae14b7e2c1ecac90b68493339a732",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P013",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026",
+        "Conjectures.Erdos.EpsMrtShortExponential.P030",
+        "Conjectures.Erdos.EpsMrtShortExponential.P031",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P036": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P036.lean",
+      "sha256": "52b4fdb8004e27c8a01ec4f1635608c4e3955bfeef5d4ec3cca6f45c2d86a4d4",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P011",
+        "Conjectures.Erdos.EpsMrtShortExponential.P012",
+        "Conjectures.Erdos.EpsMrtShortExponential.P013",
+        "Conjectures.Erdos.EpsMrtShortExponential.P030",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P037": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P037.lean",
+      "sha256": "5b8e38a9ca7a184cc3087374163d2f582c7fd479d30133051d197cbe7a2dddc7",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026",
+        "Conjectures.Erdos.EpsMrtShortExponential.P029",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P036"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P038": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P038.lean",
+      "sha256": "c672cfe5c3a06f0ba671817524eb9efb01731c7ce288343f2c860950c1723ab3",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P024",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P036",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P039": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P039.lean",
+      "sha256": "9c41dd00884105bf935e1cbc653ccf88235e8c84c0817a4052ef461b65e1b7f2",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P012",
+        "Conjectures.Erdos.EpsMrtShortExponential.P019",
+        "Conjectures.Erdos.EpsMrtShortExponential.P021",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P038"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P040": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P040.lean",
+      "sha256": "eca5ab6d7708d03b71b4171343166700632072838dd76f9008f4398e1623243c",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P038",
+        "Conjectures.Erdos.EpsMrtShortExponential.P039"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P041": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P041.lean",
+      "sha256": "386eda709c4af5a3bb2cfd0d584ceda07a410b025596cccc4b33dd1f19d1a92c",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P011",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P040"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P042": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P042.lean",
+      "sha256": "d11ad1e629d4fdae3cab26b7af1a5fd107b0dd8a5caddc029e46d130be8f3bd7",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P036",
+        "Conjectures.Erdos.EpsMrtShortExponential.P041"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P043": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P043.lean",
+      "sha256": "c3eb2a745a01ac8ca6784709b67ca38e93757b71d447c18ec09a2231ae32ee63",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P024",
+        "Conjectures.Erdos.EpsMrtShortExponential.P042"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P044": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P044.lean",
+      "sha256": "1bc3d8a9c7720729ca3e850b7359519974e51891c794997ae8dda0e2e6d8e33e",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P031",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P036",
+        "Conjectures.Erdos.EpsMrtShortExponential.P039",
+        "Conjectures.Erdos.EpsMrtShortExponential.P042",
+        "Conjectures.Erdos.EpsMrtShortExponential.P043"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P045": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P045.lean",
+      "sha256": "8f2d1269c4a7a2ffd976f6fc61c3d4c67175d0586261dbd8058a24e6cad55dc3",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P015",
+        "Conjectures.Erdos.EpsMrtShortExponential.P019",
+        "Conjectures.Erdos.EpsMrtShortExponential.P031",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P038",
+        "Conjectures.Erdos.EpsMrtShortExponential.P041",
+        "Conjectures.Erdos.EpsMrtShortExponential.P043",
+        "Conjectures.Erdos.EpsMrtShortExponential.P044"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P046": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P046.lean",
+      "sha256": "0da54565248925a320b270cdc37f0a2cdea8911896c3b56490719763a5b93c51",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P031",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P041",
+        "Conjectures.Erdos.EpsMrtShortExponential.P042",
+        "Conjectures.Erdos.EpsMrtShortExponential.P044",
+        "Conjectures.Erdos.EpsMrtShortExponential.P045"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P047": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P047.lean",
+      "sha256": "3c3bcdb3d3e863d34e5a4c7c7a9250b7baf1689e37053516886ea5d91411596a",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P006",
+        "Conjectures.Erdos.EpsMrtShortExponential.P012",
+        "Conjectures.Erdos.EpsMrtShortExponential.P019",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P036",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P038",
+        "Conjectures.Erdos.EpsMrtShortExponential.P042",
+        "Conjectures.Erdos.EpsMrtShortExponential.P045",
+        "Conjectures.Erdos.EpsMrtShortExponential.P046"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P048": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P048.lean",
+      "sha256": "4b35c5ac751ace29503d1833e3cce61453f45fd0be8282c228917df48041c837",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P030",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P036",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P039",
+        "Conjectures.Erdos.EpsMrtShortExponential.P044",
+        "Conjectures.Erdos.EpsMrtShortExponential.P045",
+        "Conjectures.Erdos.EpsMrtShortExponential.P047"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P049": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P049.lean",
+      "sha256": "0389d57c8cb71ba4dbb39bae3714949b4b2f597872c302ca2e14a3b3387403ad",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P031",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P038",
+        "Conjectures.Erdos.EpsMrtShortExponential.P045",
+        "Conjectures.Erdos.EpsMrtShortExponential.P048"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P050": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P050.lean",
+      "sha256": "18c99d8079f3e2fa6b315cc66b1c09c297f95ce3e4b859431e5ba5b027a1babc",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P001",
+        "Conjectures.Erdos.EpsMrtShortExponential.P013",
+        "Conjectures.Erdos.EpsMrtShortExponential.P032",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P038",
+        "Conjectures.Erdos.EpsMrtShortExponential.P039",
+        "Conjectures.Erdos.EpsMrtShortExponential.P044",
+        "Conjectures.Erdos.EpsMrtShortExponential.P048",
+        "Conjectures.Erdos.EpsMrtShortExponential.P049"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P051": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P051.lean",
+      "sha256": "613ed7e5e08ef3b7143a928d1c64ec789ceec4145eea32ebcd230e0f0d6bf012",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P020",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P036",
+        "Conjectures.Erdos.EpsMrtShortExponential.P042",
+        "Conjectures.Erdos.EpsMrtShortExponential.P048",
+        "Conjectures.Erdos.EpsMrtShortExponential.P049",
+        "Conjectures.Erdos.EpsMrtShortExponential.P050"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P052": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P052.lean",
+      "sha256": "e3909e11f672cdc7391cdc36aaaad30b772208731ea05dbc3f235a7442e0419a",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P021",
+        "Conjectures.Erdos.EpsMrtShortExponential.P026",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P049",
+        "Conjectures.Erdos.EpsMrtShortExponential.P050",
+        "Conjectures.Erdos.EpsMrtShortExponential.P051"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P053": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P053.lean",
+      "sha256": "4dde6b48c252cd78165391c5bac63e9b9a587af0a13a838467f02f95e7d7b407",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P036",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P046",
+        "Conjectures.Erdos.EpsMrtShortExponential.P050",
+        "Conjectures.Erdos.EpsMrtShortExponential.P051",
+        "Conjectures.Erdos.EpsMrtShortExponential.P052"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P054": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P054.lean",
+      "sha256": "e4824275e3af499adf820d99305d9eb766f1076317c45110838a186f291af89e",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P038",
+        "Conjectures.Erdos.EpsMrtShortExponential.P040",
+        "Conjectures.Erdos.EpsMrtShortExponential.P050",
+        "Conjectures.Erdos.EpsMrtShortExponential.P051",
+        "Conjectures.Erdos.EpsMrtShortExponential.P052",
+        "Conjectures.Erdos.EpsMrtShortExponential.P053"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P055": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P055.lean",
+      "sha256": "bdb95f3cda36570862f3c33a844dfc3ff83870aab85af2c2c851161b19ea7d77",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P013",
+        "Conjectures.Erdos.EpsMrtShortExponential.P025",
+        "Conjectures.Erdos.EpsMrtShortExponential.P033",
+        "Conjectures.Erdos.EpsMrtShortExponential.P034",
+        "Conjectures.Erdos.EpsMrtShortExponential.P035",
+        "Conjectures.Erdos.EpsMrtShortExponential.P036",
+        "Conjectures.Erdos.EpsMrtShortExponential.P037",
+        "Conjectures.Erdos.EpsMrtShortExponential.P038",
+        "Conjectures.Erdos.EpsMrtShortExponential.P039",
+        "Conjectures.Erdos.EpsMrtShortExponential.P040",
+        "Conjectures.Erdos.EpsMrtShortExponential.P044",
+        "Conjectures.Erdos.EpsMrtShortExponential.P045",
+        "Conjectures.Erdos.EpsMrtShortExponential.P048",
+        "Conjectures.Erdos.EpsMrtShortExponential.P049",
+        "Conjectures.Erdos.EpsMrtShortExponential.P051",
+        "Conjectures.Erdos.EpsMrtShortExponential.P053",
+        "Conjectures.Erdos.EpsMrtShortExponential.P054"
+      ]
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P056": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsMrtShortExponential/P056.lean",
+      "sha256": "f3cbda5ffcfacbf842e350e00dcb62e693ff14e623d466ad68ff6312ca559315",
+      "imports": [
+        "Conjectures.Erdos.EpsMrtShortExponential.P044",
+        "Conjectures.Erdos.EpsMrtShortExponential.P046",
+        "Conjectures.Erdos.EpsMrtShortExponential.P047",
+        "Conjectures.Erdos.EpsMrtShortExponential.P048",
+        "Conjectures.Erdos.EpsMrtShortExponential.P050",
+        "Conjectures.Erdos.EpsMrtShortExponential.P055"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007TruncatedSiteWeight": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007TruncatedSiteWeight.lean",
+      "sha256": "bfe786afb2404aa63be641a5ac519f22f3e98cc8d8657464561acc2018eded53",
+      "imports": []
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace.lean",
+      "sha256": "efac67cf09252417a776a280413af31e121f6bbc361a1eb1c2fd2787e351d8d0",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.TraceBound"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ArithmeticWords": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/ArithmeticWords.lean",
+      "sha256": "f905592b4a54370d52f33b7133094a36fa366e075828b3d205aa444fdb7773f1",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.ModelTrace",
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.WordExpansion"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.CenteredWords": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/CenteredWords.lean",
+      "sha256": "d82e9a04e3b55f526f2391a547c33e3fb0a8a634a2d0384011aa261b0fb0c649",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007TruncatedSiteWeight",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai15"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.FiniteLaw": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/FiniteLaw.lean",
+      "sha256": "9c9b99a83db57fcfb799c557242b8daa092aeb7b2fd8687e77cb461116a0f6d5",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.ProductMoments"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ForestEncoding": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/ForestEncoding.lean",
+      "sha256": "6d01c1dc5e805670f8dffa1c9185fadc9e60bca493981e8c39186c21b2c9b04e",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.WitnessGeometry"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.Graph": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/Graph.lean",
+      "sha256": "84cd3737a8c07f9e17e504a76db718f1a4a231ec711752c550271ecbef43c94d",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007TruncatedSiteWeight"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.IntervalTransfer": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/IntervalTransfer.lean",
+      "sha256": "acb27c50b0f0f8224e88fd83a512b538f3afba9a8a5003ad5b640bee9e06cf88",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.ModelTrace"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ModelTrace": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/ModelTrace.lean",
+      "sha256": "36098908dd39cdab5b4f02e69c80094d7e26f4dc2e976848072f3d5765d7dcc5",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.WalkModel"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.OriginAverage": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/OriginAverage.lean",
+      "sha256": "9a7f2e23bab975ee237f52af401bfc45b14deef8de6e2250d28887f43a8eb5a4",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007TruncatedSiteWeight"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ProductMoments": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/ProductMoments.lean",
+      "sha256": "b665ddb6aedef86cd5062b5bae78508a854e4555950439d4d6d29df6d95125cc",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.SingletonElimination"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.RankBounds": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/RankBounds.lean",
+      "sha256": "3762973f71f147a06f799212cfc03ba56829f58579d61fbc71aac4efe49121cd",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.ResidueLaws"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ResidueLaws": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/ResidueLaws.lean",
+      "sha256": "89722334fa00fbe7688203bb2b07da6a4016e8320a7279b5fcf2c1fbeb04d6ae",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.WeightedCounts"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.SingletonElimination": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/SingletonElimination.lean",
+      "sha256": "dfad6eecf47093cb06b0b39fcba170d5c36f04962d5afb4f7d3d2f69645f33fb",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.RankBounds"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.TraceBound": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/TraceBound.lean",
+      "sha256": "3358808d4c68674de05c7fc28db6252d428d7c18ee0a87a34c2ad476ac0f5ef4",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.IntervalTransfer",
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.ArithmeticWords"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WalkModel": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/WalkModel.lean",
+      "sha256": "50de13bb0e18bcceb6b96cddbabb7197e83139913137e9c1aa542b217475b8c6",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.Graph",
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.OriginAverage",
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.WordComparison"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WeightedCounts": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/WeightedCounts.lean",
+      "sha256": "7046499ea4c2d411cea7b066428e5248f358bde98e5152aabbc410e4dbfbbdd7",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.WitnessCatalogs"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WitnessCatalogs": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/WitnessCatalogs.lean",
+      "sha256": "958654edb2c769e0c571750511747a2aca46faee4199495e41e3751616d65d58",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.ForestEncoding"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WitnessGeometry": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/WitnessGeometry.lean",
+      "sha256": "639a2daa4b4af0013fd1817b26589019b9f9987c5375a4980d4ab2f23d880848",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.CenteredWords"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WordComparison": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/WordComparison.lean",
+      "sha256": "f0fdd370d1e314456d6c939650bcd18446abfb185ebd30893f8c2699fdadecab",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007WordwiseTrace.FiniteLaw"
+      ]
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WordExpansion": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Erdos/EpsOai007WordwiseTrace/WordExpansion.lean",
+      "sha256": "c75cc8efb87daadb78d3076152df80e25846d1d37f88aa470486add6ae22b5b6",
+      "imports": [
+        "Conjectures.Erdos.EpsOai007TruncatedSiteWeight"
+      ]
+    },
+    "Conjectures.Erdos.EpsPrimeValuationMoment": {
+      "origin": "community",
+      "path": "lean/Conjectures/Erdos/EpsPrimeValuationMoment.lean",
+      "sha256": "b4bdbf04bd0ceb52dc8d7b93051a6001fbbb4a53a787481e3e8d7148ceb76ce5",
+      "imports": []
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai01.lean",
+      "sha256": "135e66f67784818593283221923dbdb98c1189c861186d2282b6940931ba2ca6",
+      "imports": []
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai02.lean",
+      "sha256": "dba52803e1d355609e97e10d3c2e874f8c2a5fc8eafe430df7bfd264f51c6dfe",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai03": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai03.lean",
+      "sha256": "da99d65250fa47a6ac976eb3e3410ab6da29d6ca3e19fea8d6146029f67d2e95",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai04": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai04.lean",
+      "sha256": "1330361a26a44a7916354923f1d93c1e0d6aec624a05b4c66a7cfef1326a6852",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai03"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai05": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai05.lean",
+      "sha256": "da29ab9ee64481bd30c1a3fd216460859e95543015e002238f731ee45b750f85",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai03",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai04"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai06": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai06.lean",
+      "sha256": "35f37802ca5c456e9d92b1c216c14d1d74a28cad9f32f9a62e6feb25f34d5cd1",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai03",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai04",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai05"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai07": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai07.lean",
+      "sha256": "9ec563d409e2afad9dc67f292f106e4650d75981d8b1055e6638b1d31343ff04",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai03",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai06"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai08": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai08.lean",
+      "sha256": "465c41f33f49e1bfeb0678ab7185fff021097cc278120769ca73dba4c78300ee",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai04",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai06",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai07"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai09": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai09.lean",
+      "sha256": "fc52dfcee7db632fb1c64b658d526f18a8703f938b0672ccfb7cb5a2a971dde9",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai03",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai07",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai08"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai10": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai10.lean",
+      "sha256": "977aba38cd8c3239647abc2b7a08adb7cbdb1ac077ad69e4115a1580efd6e9ab",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai04",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai06",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai08",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai09"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai11": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai11.lean",
+      "sha256": "c2b4bce47ec4f6f533ea45368021576c185e2e2c0af938d019d579c7e30de478",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai04",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai06",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai07",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai08",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai09",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai10"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai12": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai12.lean",
+      "sha256": "0432e39941ac7685538892aea735a90cd0dada8df4eaaaf9912941e463ba63a3",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai07",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai09",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai11"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai13": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai13.lean",
+      "sha256": "07bc295fc5aa5bd80176a0f749e0caee70a40a971928d80e87b059ca22ec4c89",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai11",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai12"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai14": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai14.lean",
+      "sha256": "58f2816ba312724df2c4cbed1a77d5fb91eea5c94a8e19ae57f08e4b1bcc2c68",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai03",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai06",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai10",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai11",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai13"
+      ]
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai15": {
+      "origin": "visio",
+      "path": "lean/Vendor/GoldbachProofs/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai15.lean",
+      "sha256": "e2fdac910f33a29a1122a5cf36a60e7e404f19a7ec48dccc9eeea6daa07f76cf",
+      "imports": [
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai04",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai06",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai11",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai13",
+        "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai14"
+      ]
+    },
+    "ElliottCommunity108": {
+      "origin": "notes",
+      "path": "lean/ElliottCommunity108.lean",
+      "sha256": "97c5dd7c4efdf74eb5bea61cb0e4d67a41d7edee1d88672cb74c9c2955f01da5",
+      "imports": []
+    },
+    "ElliottCommunity108Assembly": {
+      "origin": "notes",
+      "path": "lean/ElliottCommunity108Assembly.lean",
+      "sha256": "ab9dcdb8389bedf524fc21fb9d6ee650460f31e51b4c6754e636b70971d4db6b",
+      "imports": [
+        "ElliottCommunity108Glue"
+      ]
+    },
+    "ElliottCommunity108Glue": {
+      "origin": "notes",
+      "path": "lean/ElliottCommunity108Glue.lean",
+      "sha256": "962770c80b5738b7124d5fa2c17acca66bea09b823658d4ac4b80f5786e6b022",
+      "imports": [
+        "ElliottCommunity108",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticPhase",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticSmoothing",
+        "AllScalesEPSElliott.Assembly.FourierAssembly",
+        "AllScalesEPSElliott.Applications.Joint2DUnsmoothing",
+        "AllScalesEPSElliott.Applications.ShiftedSmoothPairTransfer"
+      ]
+    },
+    "Item1.Band": {
+      "origin": "notes",
+      "path": "lean/Item1/Band.lean",
+      "sha256": "b1933351b9c4309f90f2a608a24dd498408f6c4a072805e4a1e8fbb6c58de66d",
+      "imports": [
+        "Item1.Scales",
+        "CommunityInputs122",
+        "ElliottCommunity108Glue"
+      ]
+    },
+    "Item1.Counts": {
+      "origin": "notes",
+      "path": "lean/Item1/Counts.lean",
+      "sha256": "1a12c11470947561827cf8a07db46ace87678246c082e45caafc61e7893e5ff1",
+      "imports": [
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticSmoothedCount"
+      ]
+    },
+    "Item1.Gaussian": {
+      "origin": "notes",
+      "path": "lean/Item1/Gaussian.lean",
+      "sha256": "f5567ac2ab1229ad21f2c1f2b89e023abba413db2a825d0dbac5d98710dbb47c",
+      "imports": [
+        "Item1.Scales",
+        "Item1.Model"
+      ]
+    },
+    "Item1.Main": {
+      "origin": "notes",
+      "path": "lean/Item1/Main.lean",
+      "sha256": "68e16f64b52d1d0bf8acbb930de2ddfb097d1ade2cffc0dc9a6857c41601794b",
+      "imports": [
+        "Item1.Band",
+        "Item1.Gaussian",
+        "Item1.Positivity",
+        "Item1.Prefix",
+        "Item1.Truncation",
+        "ElliottCommunity108Assembly",
+        "AllScalesEPSElliott.Stage2Elliott.StageOneHighFrequency",
+        "AllScalesEPSElliott.Community.DischargedInputs",
+        "AllScalesEPSElliott.LowFrequency.TauArithmeticUnsmoothing"
+      ]
+    },
+    "Item1.Model": {
+      "origin": "notes",
+      "path": "lean/Item1/Model.lean",
+      "sha256": "64404ee1ba735f44371d1c6b53c312b78798a4b4bef7f8ac7957f428a22fe386",
+      "imports": [
+        "Item1.Counts"
+      ]
+    },
+    "Item1.Positivity": {
+      "origin": "notes",
+      "path": "lean/Item1/Positivity.lean",
+      "sha256": "abae43dc4af96ae0f19a8d395e60938ceb07119756f71c59ea56964f6bdffb31",
+      "imports": [
+        "Item1.Model",
+        "AllScalesEPSElliott.Applications.ShiftedPiltzPositivityHelpers"
+      ]
+    },
+    "Item1.Prefix": {
+      "origin": "notes",
+      "path": "lean/Item1/Prefix.lean",
+      "sha256": "1f3f2aceb5fa0ad642a596a68b184cdfef8a0d6321ff61d4f98cb2995d1daebb",
+      "imports": [
+        "Item1.Counts",
+        "AllScalesEPSElliott.Assembly.PrefixLocalLimit"
+      ]
+    },
+    "Item1.Relative": {
+      "origin": "notes",
+      "path": "lean/Item1/Relative.lean",
+      "sha256": "e23fa937627e8f2727f88f88f28145839ba0873f1beeed7cac60cb86c177fcc6",
+      "imports": [
+        "Item1.Main"
+      ]
+    },
+    "Item1.Scales": {
+      "origin": "notes",
+      "path": "lean/Item1/Scales.lean",
+      "sha256": "19a631d1424e49922b3f9fb80607437f9b7115dd10d131ed1957aa562e1c9247",
+      "imports": [
+        "Item1.Counts"
+      ]
+    },
+    "Item1.Truncation": {
+      "origin": "notes",
+      "path": "lean/Item1/Truncation.lean",
+      "sha256": "bca72deb143fdb4c199f26a80d3f6cb188839c0ebbadaf229126d96608810793",
+      "imports": [
+        "Item1.Counts"
+      ]
+    },
+    "Item4.HighFrequency": {
+      "origin": "notes",
+      "path": "lean/Item4/HighFrequency.lean",
+      "sha256": "83e3145ec50128136c64b8eda28db889519b05818128470cbe46da28989e8258",
+      "imports": [
+        "Item4.Prefix",
+        "ElliottCommunity108Assembly",
+        "AllScalesEPSElliott.Applications.Joint2DDyadicHelpers",
+        "AllScalesEPSElliott.Stage2Elliott.IntervalPhaseDecay"
+      ]
+    },
+    "Item4.Main": {
+      "origin": "notes",
+      "path": "lean/Item4/Main.lean",
+      "sha256": "f9456a738ea0f28a39c65f90c9c4177b19d7e577f6c49dc0a1e7c7ac4507a40b",
+      "imports": [
+        "Item4.Smoothing",
+        "CommunityInputs122",
+        "AllScalesEPSElliott.Community.DischargedInputs"
+      ]
+    },
+    "Item4.Model": {
+      "origin": "notes",
+      "path": "lean/Item4/Model.lean",
+      "sha256": "d76f0f794cb19f9a46eb54cda8acdd0d27ca9b6a28d5a23a942d39cd3399cf13",
+      "imports": [
+        "Item4.Scale",
+        "ElliottCommunity108Glue"
+      ]
+    },
+    "Item4.Prefix": {
+      "origin": "notes",
+      "path": "lean/Item4/Prefix.lean",
+      "sha256": "be9c971772dcdbd10ab326833702fe714a600e464d5fc1d515932c2354be2982",
+      "imports": [
+        "AllScalesEPSElliott.Applications.Joint2DSmoothing",
+        "AllScalesEPSElliott.Applications.ShiftedOmegaHelpers"
+      ]
+    },
+    "Item4.Rate": {
+      "origin": "notes",
+      "path": "lean/Item4/Rate.lean",
+      "sha256": "dc276e7c562f2315964becfe0aebcadb779f056abd8bc8d3ec37c2193903190d",
+      "imports": [
+        "Item4.Tail",
+        "Item4.Scale",
+        "ElliottCommunity108Assembly"
+      ]
+    },
+    "Item4.Relative": {
+      "origin": "notes",
+      "path": "lean/Item4/Relative.lean",
+      "sha256": "4389a7d5226e660c7665bb30a525721b1095c0fc336a3e3f72c725567fdb4f5c",
+      "imports": [
+        "Item4.Main"
+      ]
+    },
+    "Item4.Scale": {
+      "origin": "notes",
+      "path": "lean/Item4/Scale.lean",
+      "sha256": "8424a9d34d68df42ece8b41a2fad004ed14c93506cd37394852a5dfcc957d66b",
+      "imports": [
+        "Item4.Prefix"
+      ]
+    },
+    "Item4.Smoothing": {
+      "origin": "notes",
+      "path": "lean/Item4/Smoothing.lean",
+      "sha256": "38b54debec376ce6593771cf29c09eeb75987ae1bdcdfe6bda1dcb1f9a4cb793",
+      "imports": [
+        "Item4.HighFrequency",
+        "Item4.Rate",
+        "Item4.Model"
+      ]
+    },
+    "Item4.Tail": {
+      "origin": "notes",
+      "path": "lean/Item4/Tail.lean",
+      "sha256": "ea90fe4f70c36abddc1210f9d7a582e1dd2287820169f39c764b95abd308ad10",
+      "imports": [
+        "Item4.Prefix",
+        "ElliottCommunity108Glue"
+      ]
+    },
+    "TwoPointAudit": {
+      "origin": "integration",
+      "path": "lean/TwoPointAudit.lean",
+      "sha256": "2cfb8ccc21862d28780202996c5caf0d72214c6feb084a390850fed8d9905ce4",
+      "imports": [
+        "TwoPointUnconditional"
+      ]
+    },
+    "TwoPointConstant": {
+      "origin": "integration",
+      "path": "lean/TwoPointConstant.lean",
+      "sha256": "15eba067c585c882e0767859b4b31e1bfa1c694eeca5654b62b902ffb66db4cf",
+      "imports": [
+        "TwoPointUnconditional"
+      ]
+    },
+    "TwoPointUnconditional": {
+      "origin": "integration",
+      "path": "lean/TwoPointUnconditional.lean",
+      "sha256": "c87e807df575549489b965fe8b145f616f87a25b77c5e424cc898ca51db29c11",
+      "imports": [
+        "AllScalesEPSElliott.Community.AllDischargedInputs",
+        "Item1.Relative",
+        "Item4.Relative"
+      ]
+    }
+  }
+}

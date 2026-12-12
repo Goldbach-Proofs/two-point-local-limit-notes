@@ -1,0 +1,72 @@
+{
+  "AllScalesEPSElliott.Community.proved_mod_five_theta_input": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "AllScalesEPSElliott.Community.proved_coleman_vk_input": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "AllScalesEPSElliott.Community.proved_mrt_short_exp_input": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "AllScalesEPSElliott.Community.proved_oai007_input": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ElliottItem1.adjacent_divisor_ratio_unconditional": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ElliottItem1.adjacent_divisor_ratio_central_unconditional": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "TwoPoint.RecheckItem1.expanded_adjacent_divisor_ratio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "TwoPoint.RecheckItem1.expanded_adjacent_divisor_ratio_central": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ElliottItem4.moving_shift_joint_erdos_kac_unconditional": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ElliottItem4.moving_shift_joint_erdos_kac_relative_unconditional": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "TwoPoint.RecheckItem4.expanded_moving_shift_joint_erdos_kac": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "TwoPoint.RecheckItem4.expanded_moving_shift_joint_erdos_kac_relative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ElliottItem1.ratio_density_model": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ElliottItem1.adjacent_divisor_ratio_with_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

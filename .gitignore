@@ -1,0 +1,8 @@
+/.lake/
+/lean/Conjectures/
+/lean/AllScalesEPSElliott/
+/lean/AnalyticNumberTheory/
+__pycache__/
+*.olean
+*.ilean
+*.ir

@@ -1,0 +1,36 @@
+name = "two_point_local_limits"
+version = "1.0.0"
+allowNonModules = true
+defaultTargets = ["TwoPoint"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "AnalyticNumberTheory"
+srcDir = "lean"
+allowNonModules = true
+globs = ["AnalyticNumberTheory.+"]
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Conjectures"
+srcDir = "lean"
+allowNonModules = true
+globs = ["Conjectures.+"]
+leanOptions = { linter.unusedVariables = false }
+
+[[lean_lib]]
+name = "AllScalesEPSElliott"
+srcDir = "lean"
+allowNonModules = true
+globs = ["AllScalesEPSElliott.+"]
+
+[[lean_lib]]
+name = "TwoPoint"
+srcDir = "lean"
+allowNonModules = true
+roots = ["TwoPointUnconditional", "TwoPointConstant", "TwoPointAudit", "ElliottCommunity108", "ElliottCommunity108Glue", "ElliottCommunity108Assembly", "CommunityInputs122", "Item1", "Item4"]
+globs = ["TwoPointUnconditional", "TwoPointConstant", "TwoPointAudit", "ElliottCommunity108", "ElliottCommunity108Glue", "ElliottCommunity108Assembly", "CommunityInputs122", "Item1.+", "Item4.+"]

@@ -1,0 +1,17 @@
+import TwoPointConstant
+import TwoPointAudit
+
+#print axioms AllScalesEPSElliott.Community.proved_mod_five_theta_input
+#print axioms AllScalesEPSElliott.Community.proved_coleman_vk_input
+#print axioms AllScalesEPSElliott.Community.proved_mrt_short_exp_input
+#print axioms AllScalesEPSElliott.Community.proved_oai007_input
+#print axioms ElliottItem1.adjacent_divisor_ratio_unconditional
+#print axioms ElliottItem1.adjacent_divisor_ratio_central_unconditional
+#print axioms TwoPoint.RecheckItem1.expanded_adjacent_divisor_ratio
+#print axioms TwoPoint.RecheckItem1.expanded_adjacent_divisor_ratio_central
+#print axioms ElliottItem4.moving_shift_joint_erdos_kac_unconditional
+#print axioms ElliottItem4.moving_shift_joint_erdos_kac_relative_unconditional
+#print axioms TwoPoint.RecheckItem4.expanded_moving_shift_joint_erdos_kac
+#print axioms TwoPoint.RecheckItem4.expanded_moving_shift_joint_erdos_kac_relative
+#print axioms ElliottItem1.ratio_density_model
+#print axioms ElliottItem1.adjacent_divisor_ratio_with_probability
