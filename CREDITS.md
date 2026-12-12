@@ -40,4 +40,4 @@ The manuscripts discuss [Stefan Ringer's fixed-ratio asymptotics](https://hexago
 
 ## AI use and review
 
-The original manuscripts disclose AI drafting and separate AI review. This edition used OpenAI Codex for integration, documentation, checks and review. The public proof records carry their own contributor and tool information. Formal verification concerns the Lean statements. The papers have not undergone human peer review. No priority claim or endorsement by cited contributors is implied.
+The original manuscripts disclose AI drafting and separate AI review. This edition used OpenAI Codex for integration, documentation, checks and review. The public proof records carry their own contributor and tool information. Formal verification concerns the Lean statements. The papers have not undergone human peer review. The qualified priority statement in the README concerns only the uniform quantitative divisor-ratio law. It reflects the literature reviewed by this edition and implies no endorsement by cited contributors.
