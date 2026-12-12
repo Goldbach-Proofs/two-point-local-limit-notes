@@ -1,10 +1,21 @@
-# Two unconditional local limit theorems
+# Hildebrand’s conjecture and two unconditional local limit theorems
 
 **Goldbach-Proofs · Lean 4.36.0 · 12 December 2026**
 
 [相邻约数比证明](papers/adjacent-divisor-ratio.zh.md) · [移动位移联合律证明](papers/moving-shift-joint-erdos-kac.zh.md) · [Lean statements](lean/TwoPointUnconditional.lean) · [Contributors](#contributors-and-commit-history) · [Verification](verification/README.md)
 
-本仓库收录两项无条件局部极限定理。第一项允许相邻约数个数之比中的二次幂指数随截点变化。第二项允许两个整数的间隔随截点增长，并在固定等差数列上同时控制两端的素因子计数。两项结论均适用于每个充分大的实数截点。
+**第一项定理无条件证明了 Hildebrand 猜想的一个加强形式。** 这个猜想问的是，在 $1\le n\le X$ 中，有多少对相邻整数 $n,n+1$ 的正约数个数相等？记正约数个数为 $\tau(n)$，令 $U=\log\log X$。在[相邻约数比定理](lean/TwoPointUnconditional.lean)中取 $a=b=1$、$m=0$，对每个充分大的实数 $X$ 都有
+
+$$
+\#\{1\le n\le X:\tau(n)=\tau(n+1)\}
+=\frac{c_1 X}{2\sqrt{\pi U}}+O\!\left(\frac{X}{U^{5/8}}\right),\qquad c_1>0.
+$$
+
+**加强在哪里？** [Ringer 的推论 4.7](https://hexagonmath.org/pdf/2612.01141v1#page=27) 已给出每个固定正有理比值的全尺度渐近式。本仓库进一步给出归一化频率的明确误差界 $O_{a,b}(U^{-5/8})$。在比值 $2^m a/b$ 中固定互素正奇数 $a,b$ 后，指数 $m$ 可随 $X$ 变化，同一误差界对所有整数 $m$ 成立。上面的相等特例及其误差界已见于 [Visio-Vanitas 的上游证明](https://github.com/Visio-Vanitas/all-scales-eps-elliott/blob/c0eb4c84dda75f7c2baaa7927cfa5b72f695a960/lean/AllScalesEPSElliott/UnconditionalMain.lean#L149-L156)。
+
+**第二项定理**给出固定等差数列上的二维 Erdős–Kac 局部极限定理。它估计 $n$ 和 $n+h$ 的素因子个数同时取两个指定整数值的频率，允许间隔 $h$ 随 $X$ 增长。
+
+**Hildebrand’s conjecture** on consecutive integers with equally many divisors follows by setting $a=b=1$ and $m=0$ in the first theorem. Terence Tao and Joni Teräväinen ([Theorem 1.7 and Remarks 4.2](https://arxiv.org/html/2512.01739v2)) obtained the equality asymptotic and a uniform divisor-ratio law outside an exceptional set of scales. [Stefan Ringer’s Corollary 4.7](https://hexagonmath.org/pdf/2612.01141v1#page=27) gives an all-scales asymptotic for each fixed positive rational ratio. Here the error bound holds for **every sufficiently large cutoff and all integer exponents simultaneously**. The equality case with the displayed error bound is already in [Visio-Vanitas’s upstream theorem](https://github.com/Visio-Vanitas/all-scales-eps-elliott/blob/c0eb4c84dda75f7c2baaa7927cfa5b72f695a960/lean/AllScalesEPSElliott/UnconditionalMain.lean#L149-L156).
 
 The application proofs by [lXiaoSel1](https://github.com/lXiaoSel1/two-point-local-limit-notes/tree/9c4f1e249c4166af9ad739db46807ac317e93a2b/lean) use the analytic framework of [Visio-Vanitas](https://github.com/Visio-Vanitas/all-scales-eps-elliott/tree/c0eb4c84dda75f7c2baaa7927cfa5b72f695a960). This edition supplies all four analytic arguments by proof. Neither result assumes GRH. The four application lemmas contributed by **Hengbote** and **nero-oss** are separate from those analytic arguments. See [credits, upstream authors and AI disclosure](CREDITS.md).
 
