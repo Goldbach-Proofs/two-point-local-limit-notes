@@ -2,7 +2,7 @@
 
 **Goldbach-Proofs · Lean 4.36.0 · 12 December 2026**
 
-[相邻约数比证明](papers/adjacent-divisor-ratio.zh.md) · [移动位移联合律证明](papers/moving-shift-joint-erdos-kac.zh.md) · [Lean statements](lean/TwoPointUnconditional.lean) · [Contributors](CREDITS.md) · [Verification](verification/README.md)
+[相邻约数比证明](papers/adjacent-divisor-ratio.zh.md) · [移动位移联合律证明](papers/moving-shift-joint-erdos-kac.zh.md) · [Lean statements](lean/TwoPointUnconditional.lean) · [Contributors](#contributors-and-commit-history) · [Verification](verification/README.md)
 
 本仓库收录两项无条件局部极限定理。第一项允许相邻约数个数之比中的二次幂指数随截点变化。第二项允许两个整数的间隔随截点增长，并在固定等差数列上同时控制两端的素因子计数。两项结论均适用于每个充分大的实数截点。
 
@@ -60,3 +60,43 @@ lake env lean --trust=0 Audit.lean
 The build is substantial. The Mathlib cache is optional if you build dependencies locally. A second run of the fetcher rechecks the installed files. Use **python scripts/fetch.py --check** for offline source verification. See [verification instructions and recorded scope](verification/README.md) for the independent kernel replay.
 
 These results have been checked locally. Neither manuscript has undergone human peer review.
+
+## Contributors and commit history
+
+The tables trace the two results through 11 contributors across five repositories. Times are Git committer timestamps in **Beijing time (UTC+08:00)**. Each hash links to the corresponding commit. For community proofs, the time records when CI committed the verified module. It does not establish when the proof was discovered or first submitted.
+
+以下按贡献列出相关提交，时间均为北京时间（UTC+8）。社区证明采用 CI 写入各模块的时间。点击短哈希可查看原始提交。完整署名、文献来源和 AI 使用说明见 [CREDITS.md](CREDITS.md)。
+
+### Manuscripts, framework and release
+
+| Contributor | Contribution | Committed (UTC+8) | Commit |
+|---|---|---|---|
+| [lXiaoSel1](https://github.com/lXiaoSel1) | Original manuscripts on both local limit laws | 2026-12-11 12:53:54 | [`598e10ee`](https://github.com/lXiaoSel1/two-point-local-limit-notes/commit/598e10eeda73b06aba70b5e33b9f24559de9fd4d) |
+| [Visio-Vanitas](https://github.com/Visio-Vanitas) | All-scales Elliott framework and integration of the analytic inputs | 2026-12-11 15:50:25 | [`c0eb4c84`](https://github.com/Visio-Vanitas/all-scales-eps-elliott/commit/c0eb4c84dda75f7c2baaa7927cfa5b72f695a960) |
+| [lXiaoSel1](https://github.com/lXiaoSel1) | Conditional Lean proofs of both application theorems | 2026-12-11 23:23:37 | [`e72a0532`](https://github.com/lXiaoSel1/two-point-local-limit-notes/commit/e72a053267dbb687176615c0449968b9caa49cf9) |
+| [lXiaoSel1](https://github.com/lXiaoSel1) | Unconditional release, model probability identification and kernel replay | 2026-12-12 21:10:50 | [`77808b9c`](https://github.com/Goldbach-Proofs/two-point-local-limit-notes/commit/77808b9c2e9059f106b15d7fb638f53d0da4db10) |
+
+### Application lemmas
+
+| Contributor | Contribution | Committed (UTC+8) | Commit |
+|---|---|---|---|
+| [nero-oss](https://github.com/nero-oss) | Prime-valuation moment estimate | 2026-12-11 14:06:25 | [`c03ac7b2`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/c03ac7b2fd7241b7f68c42e9187b466aa6bafbb9) |
+| [nero-oss](https://github.com/nero-oss) | Exceptional-product kernel transfer | 2026-12-11 14:15:44 | [`00716184`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/007161843a9f0788f626b1af406cedfab8ce6418) |
+| [Hengbote](https://github.com/Hengbote) | Marked joint kernel transfer | 2026-12-11 14:19:13 | [`37447217`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/374472170952d7aae25c469305e042e37d1a044e) |
+| [nero-oss](https://github.com/nero-oss) | Removal of smoothing for marked pairs | 2026-12-11 14:28:57 | [`48c8a739`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/48c8a739ca554db65c7c283b91016563bdb00d60) |
+
+### Upstream analytic proofs and libraries
+
+The two library entries identify the revisions of the named files used here. Both files match their upstream Git blobs.
+
+| Contributor | Contribution | Committed (UTC+8) | Commit |
+|---|---|---|---|
+| [lixiang90](https://github.com/lixiang90) | Siegel–Walfisz module | 2026-11-25 12:12:35 | [`f4970760`](https://github.com/lixiang90/AnalyticNumberTheory-Lean/commit/f49707605efb659457e85c8999c0659d5c562405) |
+| [lixiang90](https://github.com/lixiang90) | Vinogradov–Korobov strips for Dirichlet L-functions | 2026-11-25 13:29:47 | [`2b8e66bf`](https://github.com/lixiang90/AnalyticNumberTheory-Lean/commit/2b8e66bfb3279c974c23cdea68b24635d5b8baf6) |
+| [vege114514](https://github.com/vege114514) | Fundamental sieve | 2026-12-08 16:52:04 | [`9580a43b`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/9580a43b848a2d1a325eed5402a745b7a462f7f4) |
+| [chiyahoho](https://github.com/chiyahoho) | Uniform smooth-number estimate | 2026-12-10 01:53:07 | [`fa68b33f`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/fa68b33f6060064be2feaaa45405a98678bf882a) |
+| [WhymustIhaveaname](https://github.com/WhymustIhaveaname) | Base bridge for the trace estimate | 2026-12-11 01:17:54 | [`cfb77166`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/cfb771662aad417942aada8c6fad69693d9c7d1b) |
+| [mathjiajia](https://github.com/mathjiajia) | Truncated site weights | 2026-12-11 03:21:07 | [`8c9158da`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/8c9158dadf5a7886e8ce84c69b4f3a9e5815cfbd) |
+| [ZhiliZeng6648](https://github.com/ZhiliZeng6648) | Deleted-envelope estimate | 2026-12-11 08:31:59 | [`06999c22`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/06999c22c780576c7d285c300ab2624662a1ac88) |
+| [YuukiYuri-Code](https://github.com/YuukiYuri-Code) | Wordwise trace estimate | 2026-12-11 11:45:03 | [`dbc2eccf`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/dbc2eccfd57255ac39f83fb6640ed2e470731d41) |
+| [nero-oss](https://github.com/nero-oss) | MRT short exponential sums | 2026-12-11 14:44:31 | [`74204b23`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/74204b232a43fda50693fbf806a8d82674521eff) |
